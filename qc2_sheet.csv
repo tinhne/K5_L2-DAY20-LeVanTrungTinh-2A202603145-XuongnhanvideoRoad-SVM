@@ -1,0 +1,215 @@
+﻿clip_id,qc_code,status,evidence,jpeg_frame,xml_frame,track_id,label,severity,unit
+c01,QCD-25,ĐỦ HỒ SƠ,"Đủ 11/12 cột bắt buộc (creative_commons, giấy phép ghi trong sources.csv); recorded_date để trống (cột này không bắt buộc, nguồn không nêu ngày quay).",,,,,,
+c01,QCD-27,ĐẠT,"20 JPEG rộng 1280 px (1280x720), đúng mẫu tên teamA_c01_001..020, đúng thứ tự, 20 mã băm khác nhau.",,,,,,
+c02,QCD-25,ĐỦ HỒ SƠ,"Đủ 11/12 cột bắt buộc (creative_commons, giấy phép ghi trong sources.csv); recorded_date để trống (cột này không bắt buộc, nguồn không nêu ngày quay).",,,,,,
+c02,QCD-27,ĐẠT,"20 JPEG rộng 1280 px (1280x720), đúng mẫu tên teamA_c02_001..020, đúng thứ tự, 20 mã băm khác nhau.",,,,,,
+c03,QCD-25,CẦN XÉT,"Đủ 11/12 cột có giá trị (CC BY 3.0, Wikimedia); recorded_date ghi 'Chưa rõ; phát hành 2016-07-14'. Cột conditions ghi máy đặt cố định ở mép đường, chưa phải camera gắn trên xe như mục 3 'Góc quay'; coach/Hùng quyết định giữ hay thay clip.",,,,,,
+c03,QCD-27,ĐẠT,"20 JPEG, rộng 1280 px (cao 676 px do bản gốc 3840x2026), đúng mẫu tên teamA_c03_001..020, đúng thứ tự, 20 mã băm khác nhau.",,,,,,
+c04,QCD-25,ĐỦ HỒ SƠ,"Đủ 11/12 cột bắt buộc (creative_commons, giấy phép ghi trong sources.csv); recorded_date để trống (cột này không bắt buộc, nguồn không nêu ngày quay).",,,,,,
+c04,QCD-27,ĐẠT,"20 JPEG rộng 1280 px (1280x720), đúng mẫu tên teamA_c04_001..020, đúng thứ tự, 20 mã băm khác nhau.",,,,,,
+c05,QCD-25,ĐỦ HỒ SƠ,"Đủ 11/12 cột bắt buộc (creative_commons, giấy phép ghi trong sources.csv); recorded_date để trống (cột này không bắt buộc, nguồn không nêu ngày quay).",,,,,,
+c05,QCD-27,ĐẠT,"20 JPEG rộng 1280 px (1280x720), đúng mẫu tên teamA_c05_001..020, đúng thứ tự, 20 mã băm khác nhau.",,,,,,
+c06,QCD-25,ĐỦ HỒ SƠ,"Đủ 11/12 cột bắt buộc (creative_commons, giấy phép ghi trong sources.csv); recorded_date để trống (cột này không bắt buộc, nguồn không nêu ngày quay).",,,,,,
+c06,QCD-27,ĐẠT,"20 JPEG rộng 1280 px (1280x720), đúng mẫu tên teamA_c06_001..020, đúng thứ tự, 20 mã băm khác nhau.",,,,,,
+c07,QCD-25,ĐỦ HỒ SƠ,"Đủ 11/12 cột bắt buộc (creative_commons, giấy phép ghi trong sources.csv); recorded_date để trống (cột này không bắt buộc, nguồn không nêu ngày quay).",,,,,,
+c07,QCD-27,ĐẠT,"20 JPEG rộng 1280 px (1280x720), đúng mẫu tên teamA_c07_001..020, đúng thứ tự, 20 mã băm khác nhau.",,,,,,
+c08,QCD-25,ĐỦ HỒ SƠ,"Đủ 11/12 cột bắt buộc (creative_commons, giấy phép ghi trong sources.csv); recorded_date để trống (cột này không bắt buộc, nguồn không nêu ngày quay).",,,,,,
+c08,QCD-27,ĐẠT,"20 JPEG rộng 1280 px (1280x720), đúng mẫu tên teamA_c08_001..020, đúng thứ tự, 20 mã băm khác nhau.",,,,,,
+c09,QCD-25,ĐỦ HỒ SƠ,"Đủ 11/12 cột bắt buộc (creative_commons, giấy phép ghi trong sources.csv); recorded_date để trống (cột này không bắt buộc, nguồn không nêu ngày quay).",,,,,,
+c09,QCD-27,ĐẠT,"20 JPEG rộng 1280 px (1280x720), đúng mẫu tên teamA_c09_001..020, đúng thứ tự, 20 mã băm khác nhau.",,,,,,
+c10,QCD-25,ĐỦ HỒ SƠ,"Đủ 11/12 cột bắt buộc (creative_commons, giấy phép ghi trong sources.csv); recorded_date để trống (cột này không bắt buộc, nguồn không nêu ngày quay).",,,,,,
+c10,QCD-27,ĐẠT,"20 JPEG rộng 1280 px (1280x720), đúng mẫu tên teamA_c10_001..020, đúng thứ tự, 20 mã băm khác nhau.",,,,,,
+toan_nhom,QCD-26,ĐẠT,"Ảnh nhúng duy nhất trong 3 PDF là 2 ảnh crop present.pdf trang 4 (225x112 và 820x228 px), xem ở độ phân giải gốc: không thấy biển số đọc được, mặt người, toạ độ GPS hay chữ thông tin camera. bao_cao_nghiem_thu.pdf và guideline_v1.pdf không có ảnh nhúng. contact_sheet.jpg là ảnh nội bộ, không nộp.",,,,,,
+c02,-,ĐÃ RÀ,"Hộp (154, 248)-(176, 285) ôm đầu đèn; color=unknown, facing=back khớp ảnh",1,0,0,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (266, 248)-(289, 287) ôm đầu đèn; color=unknown, facing=back khớp ảnh",1,0,1,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (387, 317)-(400, 331) ôm đầu đèn đỏ nhỏ phía trên, lamp đỏ sáng nằm trong hộp; color=red khớp",1,0,2,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1009, 359)-(1028, 428) ôm đầu đèn; color=green, facing=side khớp ảnh",1,0,3,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1156, 374)-(1174, 397) ôm sát biển; group=prohibitory khớp ảnh (tấm xanh phía dưới nay đã có track 8)",1,0,4,traffic_sign,-,shape_frame
+c02,QC1-03,LỖI,"[CA MƠ HỒ] Vạch trắng giữ position=other (xe chạy lệch vạch: x tại y=719 đi từ ≈595 sang ≈706 so với tâm ảnh 640). Nếu coi là L1/R1 của làn xe thì sai position; không có quy tắc v1 cho ca này (Thắng giữ other, hình học giữ nguyên)",1,0,5,lane,nặng,shape_frame
+c02,-,ĐÃ RÀ,"Polygon 9 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ",1,0,6,drivable,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (386, 336)-(401, 375) ôm đầu đèn; color=red, facing=front khớp ảnh",1,0,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1157, 397)-(1177, 428) ôm sát biển; group=information khớp ảnh",1,0,8,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (380, 311)-(394, 326) ôm đầu đèn đỏ nhỏ phía trên, lamp đỏ sáng nằm trong hộp; color=red khớp",3,2,2,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp ôm đầu 3 lamp; màu khớp ảnh (JPG3, 8 red; JPG18 ánh đỏ rất mờ, unknown)",3,2,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1181, 396)-(1205, 427) ôm sát biển; group=information khớp ảnh",3,2,8,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (120, 230)-(141, 273) ôm đầu đèn; color=unknown, facing=back khớp ảnh",5,4,0,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (241, 231)-(266, 274) ôm đầu đèn; color=unknown, facing=back khớp ảnh",5,4,1,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (372, 306)-(387, 321) ôm đầu đèn đỏ nhỏ phía trên, lamp đỏ sáng nằm trong hộp; color=red khớp",5,4,2,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1047, 352)-(1067, 421) ôm đầu đèn; color=green, facing=side khớp ảnh",5,4,3,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1206, 370)-(1227, 393) ôm sát biển; group=prohibitory khớp ảnh (tấm xanh phía dưới nay đã có track 8)",5,4,4,traffic_sign,-,shape_frame
+c02,QC1-03,LỖI,"[CA MƠ HỒ] Vạch trắng giữ position=other (xe chạy lệch vạch: x tại y=719 đi từ ≈595 sang ≈706 so với tâm ảnh 640). Nếu coi là L1/R1 của làn xe thì sai position; không có quy tắc v1 cho ca này (Thắng giữ other, hình học giữ nguyên)",5,4,5,lane,nặng,shape_frame
+c02,-,ĐÃ RÀ,"Polygon 9 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ",5,4,6,drivable,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (372, 327)-(387, 368) ôm đầu đèn; color=red, facing=front khớp ảnh",5,4,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1206, 394)-(1232, 427) ôm sát biển; group=information khớp ảnh",5,4,8,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (363, 300)-(378, 316) ôm đầu đèn đỏ nhỏ phía trên, lamp đỏ sáng nằm trong hộp; color=red khớp",8,7,2,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp ôm đầu 3 lamp; màu khớp ảnh (JPG3, 8 red; JPG18 ánh đỏ rất mờ, unknown)",8,7,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1240, 394)-(1268, 427) ôm sát biển; group=information khớp ảnh",8,7,8,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (84, 213)-(105, 259) ôm đầu đèn; color=unknown, facing=back khớp ảnh",10,9,0,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (215, 216)-(239, 261) ôm đầu đèn; color=unknown, facing=back khớp ảnh",10,9,1,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (356, 296)-(372, 311) ôm đầu đèn đỏ nhỏ phía trên, lamp đỏ sáng nằm trong hộp; color=red khớp",10,9,2,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1086, 342)-(1107, 417) ôm đầu đèn; color=green, facing=side khớp ảnh",10,9,3,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1263, 364)-(1280, 387) ôm sát biển; group=prohibitory khớp ảnh (tấm xanh phía dưới nay đã có track 8)",10,9,4,traffic_sign,-,shape_frame
+c02,QC1-03,LỖI,"[CA MƠ HỒ] Vạch trắng giữ position=other (xe chạy lệch vạch: x tại y=719 đi từ ≈595 sang ≈706 so với tâm ảnh 640). Nếu coi là L1/R1 của làn xe thì sai position; không có quy tắc v1 cho ca này (Thắng giữ other, hình học giữ nguyên)",10,9,5,lane,nặng,shape_frame
+c02,-,ĐÃ RÀ,"Polygon 9 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ",10,9,6,drivable,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (355, 318)-(373, 363) ôm đầu đèn; color=red, facing=front khớp ảnh",10,9,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1259, 393)-(1280, 427) ôm sát biển; group=information khớp ảnh",10,9,8,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Lamp trên sáng đỏ thấy trong ảnh (JPG13 yếu hơn), color=red khớp",11,10,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Lamp trên sáng đỏ thấy trong ảnh (JPG13 yếu hơn), color=red khớp",12,11,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (344, 290)-(362, 306) ôm đầu đèn đỏ nhỏ phía trên, lamp đỏ sáng nằm trong hộp; color=red khớp",13,12,2,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Lamp trên sáng đỏ thấy trong ảnh (JPG13 yếu hơn), color=red khớp",13,12,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (126, 404)-(138, 419) ôm sát biển; group=prohibitory khớp ảnh",14,13,9,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (125, 418)-(138, 433) ôm sát biển; group=prohibitory khớp ảnh",14,13,10,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (46, 195)-(72, 246) ôm đầu đèn; color=unknown, facing=back khớp ảnh",15,14,0,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (186, 196)-(217, 248) ôm đầu đèn; color=unknown, facing=back khớp ảnh",15,14,1,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (338, 286)-(357, 302) ôm đầu đèn đỏ nhỏ phía trên, lamp đỏ sáng nằm trong hộp; color=red khớp",15,14,2,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1116, 328)-(1139, 406) ôm đầu đèn; color=green, facing=side khớp ảnh",15,14,3,traffic_light,-,shape_frame
+c02,QC1-03,LỖI,"[CA MƠ HỒ] Vạch trắng giữ position=other (xe chạy lệch vạch: x tại y=719 đi từ ≈595 sang ≈706 so với tâm ảnh 640). Nếu coi là L1/R1 của làn xe thì sai position; không có quy tắc v1 cho ca này (Thắng giữ other, hình học giữ nguyên)",15,14,5,lane,nặng,shape_frame
+c02,-,ĐÃ RÀ,"Polygon 9 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ",15,14,6,drivable,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (338, 310)-(357, 358) ôm đầu đèn; color=unknown, facing=front khớp ảnh",15,14,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (124, 404)-(135, 419) ôm sát biển; group=prohibitory khớp ảnh",15,14,9,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (122, 418)-(134, 433) ôm sát biển; group=prohibitory khớp ảnh",15,14,10,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (123, 404)-(134, 420) ôm sát biển; group=prohibitory khớp ảnh",16,15,9,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (120, 418)-(133, 433) ôm sát biển; group=prohibitory khớp ảnh",16,15,10,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (122, 405)-(132, 420) ôm sát biển; group=prohibitory khớp ảnh",17,16,9,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (118, 418)-(132, 434) ôm sát biển; group=prohibitory khớp ảnh",17,16,10,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (328, 282)-(347, 299) ôm đầu đèn đỏ nhỏ phía trên, lamp đỏ sáng nằm trong hộp; color=red khớp",18,17,2,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp ôm đầu 3 lamp; màu khớp ảnh (JPG3, 8 red; JPG18 ánh đỏ rất mờ, unknown)",18,17,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (121, 406)-(130, 420) ôm sát biển; group=prohibitory khớp ảnh",18,17,9,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (117, 419)-(130, 434) ôm sát biển; group=prohibitory khớp ảnh",18,17,10,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (120, 406)-(129, 421) ôm sát biển; group=prohibitory khớp ảnh",19,18,9,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (115, 419)-(129, 434) ôm sát biển; group=prohibitory khớp ảnh",19,18,10,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (27, 189)-(51, 241) ôm đầu đèn; color=unknown, facing=back khớp ảnh",20,19,0,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (173, 189)-(206, 242) ôm đầu đèn; color=unknown, facing=back khớp ảnh",20,19,1,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (324, 280)-(344, 298) ôm đầu đèn đỏ nhỏ phía trên, lamp đỏ sáng nằm trong hộp; color=red khớp",20,19,2,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (1137,334)-(1157,413) rộng 20 px khớp đầu đèn; occluded=1 do mái taxi, màu green giữ theo frame trước",20,19,3,traffic_light,-,shape_frame
+c02,QC1-03,LỖI,"[CA MƠ HỒ] Vạch trắng giữ position=other (xe chạy lệch vạch: x tại y=719 đi từ ≈595 sang ≈706 so với tâm ảnh 640). Nếu coi là L1/R1 của làn xe thì sai position; không có quy tắc v1 cho ca này (Thắng giữ other, hình học giữ nguyên)",20,19,5,lane,nặng,shape_frame
+c02,-,ĐÃ RÀ,"Polygon 9 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ",20,19,6,drivable,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (324, 308)-(346, 358) ôm đầu đèn; color=unknown, facing=front khớp ảnh",20,19,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (117, 406)-(129, 421) ôm sát biển; group=prohibitory khớp ảnh",20,19,9,traffic_sign,-,shape_frame
+c02,-,ĐÃ RÀ,"Hộp (115, 419)-(129, 435) ôm sát biển; group=prohibitory khớp ảnh",20,19,10,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (208, 350)-(241, 386) ôm sát biển; group=prohibitory khớp ảnh",1,0,0,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (186, 382)-(248, 421) ôm sát biển; group=information khớp ảnh",1,0,1,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (48, 375)-(123, 437) ôm sát biển; group=information khớp ảnh",1,0,2,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1056, 365)-(1099, 405) ôm sát biển; group=prohibitory khớp ảnh",1,0,3,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1056, 402)-(1098, 419) ôm sát biển; group=supplementary khớp ảnh",1,0,4,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1059, 421)-(1098, 456) ôm sát biển; group=supplementary khớp ảnh",1,0,5,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Polygon 9 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ",1,0,6,drivable,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (0, 357)-(12, 385) ôm sát biển; group=warning khớp ảnh",1,0,7,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (0, 385)-(19, 447) ôm sát biển; group=information khớp ảnh",1,0,8,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (203, 350)-(236, 385) ôm sát biển; group=prohibitory khớp ảnh",5,4,0,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (182, 382)-(243, 420) ôm sát biển; group=information khớp ảnh",5,4,1,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (42, 375)-(116, 434) ôm sát biển; group=information khớp ảnh",5,4,2,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1051, 365)-(1092, 404) ôm sát biển; group=prohibitory khớp ảnh",5,4,3,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1050, 401)-(1093, 418) ôm sát biển; group=supplementary khớp ảnh",5,4,4,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1054, 420)-(1092, 456) ôm sát biển; group=supplementary khớp ảnh",5,4,5,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Polygon 9 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ",5,4,6,drivable,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (0, 360)-(7, 380) ôm sát biển; group=warning khớp ảnh",5,4,7,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (0, 387)-(15, 445) ôm sát biển; group=information khớp ảnh",5,4,8,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (0, 362)-(7, 382) ôm sát biển; group=warning khớp ảnh",7,6,7,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (0, 383)-(12, 443) ôm sát biển; group=information khớp ảnh",7,6,8,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (0, 365)-(7, 385) ôm sát biển; group=warning khớp ảnh",8,7,7,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (0, 392)-(11, 443) ôm sát biển; group=information khớp ảnh",8,7,8,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (194, 347)-(227, 381) ôm sát biển; group=prohibitory khớp ảnh",10,9,0,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (172, 378)-(236, 418) ôm sát biển; group=information khớp ảnh",10,9,1,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (34, 371)-(107, 434) ôm sát biển; group=information khớp ảnh",10,9,2,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1041, 364)-(1084, 404) ôm sát biển; group=prohibitory khớp ảnh",10,9,3,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1041, 401)-(1084, 417) ôm sát biển; group=supplementary khớp ảnh",10,9,4,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1045, 419)-(1082, 453) ôm sát biển; group=supplementary khớp ảnh",10,9,5,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Polygon 9 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ",10,9,6,drivable,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (175, 351)-(209, 385) ôm sát biển; group=prohibitory khớp ảnh",15,14,0,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (154, 383)-(217, 423) ôm sát biển; group=information khớp ảnh",15,14,1,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (11, 376)-(87, 438) ôm sát biển; group=information khớp ảnh",15,14,2,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1023, 369)-(1066, 409) ôm sát biển; group=prohibitory khớp ảnh",15,14,3,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1023, 408)-(1065, 425) ôm sát biển; group=supplementary khớp ảnh",15,14,4,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1027, 425)-(1064, 460) ôm sát biển; group=supplementary khớp ảnh",15,14,5,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Polygon 9 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ",15,14,6,drivable,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (159, 343)-(194, 377) ôm sát biển; group=prohibitory khớp ảnh",20,19,0,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (139, 377)-(202, 418) ôm sát biển; group=information khớp ảnh",20,19,1,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (0, 367)-(69, 430) ôm sát biển; group=information khớp ảnh",20,19,2,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1008, 370)-(1050, 410) ôm sát biển; group=prohibitory khớp ảnh",20,19,3,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1008, 408)-(1050, 425) ôm sát biển; group=supplementary khớp ảnh",20,19,4,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp (1010, 425)-(1048, 461) ôm sát biển; group=supplementary khớp ảnh",20,19,5,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Polygon 9 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ",20,19,6,drivable,-,shape_frame
+c04,-,ĐÃ RÀ,"Polyline (130, 719)…(596, 479) nằm trên vạch (lệch ≤5 px); L1/solid/yellow khớp",1,0,0,lane,-,shape_frame
+c04,QC1-07,LỖI,"[CA MƠ HỒ] Biên trái nay chạy dọc vạch đôi vàng L1 (polygon bắt đầu (130..240,719) trùng L1); không còn tràn sang làn ngược chiều. Còn lại EC-09: nếu guideline quyết định drivable là toàn mặt đường thì phải hoàn lại bản v0. Hình học khớp ảnh (biên phải bám bó vỉa)",1,0,1,drivable,chính,shape_frame
+c04,-,ĐÃ RÀ,"Polyline (172, 719)…(591, 481) nằm trên vạch (lệch ≤5 px); L1/solid/yellow khớp",5,4,0,lane,-,shape_frame
+c04,QC1-07,LỖI,"[CA MƠ HỒ] Biên trái nay chạy dọc vạch đôi vàng L1 (polygon bắt đầu (130..240,719) trùng L1); không còn tràn sang làn ngược chiều. Còn lại EC-09: nếu guideline quyết định drivable là toàn mặt đường thì phải hoàn lại bản v0. Hình học khớp ảnh (biên phải bám bó vỉa)",5,4,1,drivable,chính,shape_frame
+c04,-,ĐÃ RÀ,"Polyline (196, 719)…(590, 488) nằm trên vạch (lệch ≤5 px); L1/solid/yellow khớp",10,9,0,lane,-,shape_frame
+c04,QC1-07,LỖI,"[CA MƠ HỒ] Biên trái nay chạy dọc vạch đôi vàng L1 (polygon bắt đầu (130..240,719) trùng L1); không còn tràn sang làn ngược chiều. Còn lại EC-09: nếu guideline quyết định drivable là toàn mặt đường thì phải hoàn lại bản v0. Hình học khớp ảnh (biên phải bám bó vỉa)",10,9,1,drivable,chính,shape_frame
+c04,-,ĐÃ RÀ,"Polyline (216, 719)…(589, 492) nằm trên vạch (lệch ≤5 px); L1/solid/yellow khớp",15,14,0,lane,-,shape_frame
+c04,QC1-07,LỖI,"[CA MƠ HỒ] Biên trái nay chạy dọc vạch đôi vàng L1 (polygon bắt đầu (130..240,719) trùng L1); không còn tràn sang làn ngược chiều. Còn lại EC-09: nếu guideline quyết định drivable là toàn mặt đường thì phải hoàn lại bản v0. Hình học khớp ảnh (biên phải bám bó vỉa)",15,14,1,drivable,chính,shape_frame
+c04,-,ĐÃ RÀ,"Polyline (240, 719)…(596, 499) nằm trên vạch (lệch ≤5 px); L1/solid/yellow khớp",20,19,0,lane,-,shape_frame
+c04,QC1-07,LỖI,"[CA MƠ HỒ] Biên trái nay chạy dọc vạch đôi vàng L1 (polygon bắt đầu (130..240,719) trùng L1); không còn tràn sang làn ngược chiều. Còn lại EC-09: nếu guideline quyết định drivable là toàn mặt đường thì phải hoàn lại bản v0. Hình học khớp ảnh (biên phải bám bó vỉa)",20,19,1,drivable,chính,shape_frame
+c06,-,ĐÃ RÀ,"L1 sau sửa nằm trong vệt sơn, lệch tâm ≈2.2 px (profile độ sáng; crop x4 đối chiếu)",1,0,0,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Polyline (922, 719)…(692, 535) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp; kiểm bằng ảnh và hàng điểm sáng, lệch ngang 2-7 px (≤4,5 px vuông góc)",1,0,1,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Biên trái nay trùng L1 mới (nằm trong vệt sơn, không chạm bó vỉa), biên phải theo R1; đạt",1,0,2,drivable,-,shape_frame
+c06,-,ĐÃ RÀ,"L1 sau sửa nằm trong vệt sơn, lệch tâm ≈2.8 px (profile độ sáng; crop x4 đối chiếu)",3,2,0,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Polyline (925, 719)…(695, 535) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp; kiểm bằng ảnh và hàng điểm sáng, lệch ngang 2-7 px (≤4,5 px vuông góc)",3,2,1,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Biên trái nay trùng L1 mới (nằm trong vệt sơn, không chạm bó vỉa), biên phải theo R1; đạt",3,2,2,drivable,-,shape_frame
+c06,-,ĐÃ RÀ,"L1 sau sửa nằm trong vệt sơn, lệch tâm ≈2.6 px (profile độ sáng; crop x4 đối chiếu)",5,4,0,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Polyline (928, 719)…(698, 535) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp; kiểm bằng ảnh và hàng điểm sáng, lệch ngang 2-7 px (≤4,5 px vuông góc)",5,4,1,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Biên trái nay trùng L1 mới (nằm trong vệt sơn, không chạm bó vỉa), biên phải theo R1; đạt",5,4,2,drivable,-,shape_frame
+c06,-,ĐÃ RÀ,"L1 sau sửa nằm trong vệt sơn, lệch tâm ≈2.0 px (profile độ sáng; crop x4 đối chiếu)",8,7,0,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Polyline (933, 719)…(703, 535) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp; kiểm bằng ảnh và hàng điểm sáng, lệch ngang 2-7 px (≤4,5 px vuông góc)",8,7,1,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Biên trái nay trùng L1 mới (nằm trong vệt sơn, không chạm bó vỉa), biên phải theo R1; đạt",8,7,2,drivable,-,shape_frame
+c06,-,ĐÃ RÀ,"L1 sau sửa nằm trong vệt sơn, lệch tâm ≈3.2 px (profile độ sáng; crop x4 đối chiếu)",10,9,0,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Polyline (936, 719)…(706, 535) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp; kiểm bằng ảnh và hàng điểm sáng, lệch ngang 2-7 px (≤4,5 px vuông góc)",10,9,1,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Biên trái nay trùng L1 mới (nằm trong vệt sơn, không chạm bó vỉa), biên phải theo R1; đạt",10,9,2,drivable,-,shape_frame
+c06,-,ĐÃ RÀ,"Hộp (1244, 386)-(1279, 422) ôm sát biển; group=prohibitory khớp ảnh",10,9,3,traffic_sign,-,shape_frame
+c06,-,ĐÃ RÀ,"Hộp (1249, 422)-(1279, 459) ôm sát biển; group=prohibitory khớp ảnh",10,9,4,traffic_sign,-,shape_frame
+c06,-,ĐÃ RÀ,"L1 sau sửa nằm trong vệt sơn, lệch tâm ≈≈3 (2/3 hàng sạch) px (profile độ sáng; crop x4 đối chiếu)",13,12,0,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Polyline (934, 719)…(704, 535) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp; kiểm bằng ảnh và hàng điểm sáng, lệch ngang 2-7 px (≤4,5 px vuông góc)",13,12,1,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Biên trái nay trùng L1 mới (nằm trong vệt sơn, không chạm bó vỉa), biên phải theo R1; đạt",13,12,2,drivable,-,shape_frame
+c06,QC1-04,LỖI,"[CA MƠ HỒ] L1 sau sửa: trung bình 5,4 px, hai đầu polyline lệch 7-8 px ngược phía (góc hơi sai), sát ngưỡng",15,14,0,lane,chính,shape_frame
+c06,-,ĐÃ RÀ,"Polyline (933, 719)…(703, 535) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp; kiểm bằng ảnh và hàng điểm sáng, lệch ngang 2-7 px (≤4,5 px vuông góc)",15,14,1,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Biên trái nay trùng L1 mới (nằm trong vệt sơn, không chạm bó vỉa), biên phải theo R1; đạt",15,14,2,drivable,-,shape_frame
+c06,-,ĐÃ RÀ,"L1 sau sửa nằm trong vệt sơn, lệch tâm ≈3.7 px (profile độ sáng; crop x4 đối chiếu)",18,17,0,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Polyline (925, 719)…(695, 535) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp; kiểm bằng ảnh và hàng điểm sáng, lệch ngang 2-7 px (≤4,5 px vuông góc)",18,17,1,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Biên trái nay trùng L1 mới (nằm trong vệt sơn, không chạm bó vỉa), biên phải theo R1; đạt",18,17,2,drivable,-,shape_frame
+c06,-,ĐÃ RÀ,"L1 sau sửa nằm trong vệt sơn, lệch tâm ≈2.9 px (profile độ sáng; crop x4 đối chiếu)",20,19,0,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Polyline (920, 719)…(690, 535) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp; kiểm bằng ảnh và hàng điểm sáng, lệch ngang 2-7 px (≤4,5 px vuông góc)",20,19,1,lane,-,shape_frame
+c06,-,ĐÃ RÀ,"Biên trái nay trùng L1 mới (nằm trong vệt sơn, không chạm bó vỉa), biên phải theo R1; đạt",20,19,2,drivable,-,shape_frame
+c08,-,ĐÃ RÀ,"Polygon 6 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ; đỉnh phẳng dừng sớm 50-70 px, ghi nhận không tính",1,0,0,drivable,-,shape_frame
+c08,-,ĐÃ RÀ,"Polyline (786, 640)…(736, 586) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp",1,0,1,lane,-,shape_frame
+c08,QC1-08,LỖI,"[CA MƠ HỒ] Hộp (413,0)-(458,14) ôm số đếm lùi đỏ bị cắt trên cột vượt ngang, không phải đầu đèn tín hiệu (hộp phụ; Đức tự ghi chưa chắc). Guideline v1 chưa có quy tắc cho đèn đếm ngược",1,0,2,traffic_light,chính,shape_frame
+c08,-,ĐÃ RÀ,"Hộp (878,0)-(977,14) ôm đầu đèn bên phải của cột vượt ngang, lamp xanh sáng ở x≈972; color=green khớp, edge_zone=true",1,0,3,traffic_light,-,shape_frame
+c08,-,ĐÃ RÀ,"Polygon 6 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ; đỉnh phẳng dừng sớm 50-70 px, ghi nhận không tính",5,4,0,drivable,-,shape_frame
+c08,-,ĐÃ RÀ,"Polyline R1 mới nằm trên vạch đứt xa nhìn thấy ở crop x6, lệch ≤5 px; đã nối lại ở JPG5-6 (đóng QCV-24)",5,4,1,lane,-,shape_frame
+c08,-,ĐÃ RÀ,"Polyline R1 mới nằm trên vạch đứt xa nhìn thấy ở crop x6, lệch ≤5 px; đã nối lại ở JPG5-6 (đóng QCV-24)",6,5,1,lane,-,shape_frame
+c08,-,ĐÃ RÀ,"Polygon 6 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ; đỉnh phẳng dừng sớm 50-70 px, ghi nhận không tính",10,9,0,drivable,-,shape_frame
+c08,-,ĐÃ RÀ,"Polyline (844, 694)…(772, 620) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp",10,9,1,lane,-,shape_frame
+c08,-,ĐÃ RÀ,"Polygon 6 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ; đỉnh phẳng dừng sớm 50-70 px, ghi nhận không tính",15,14,0,drivable,-,shape_frame
+c08,-,ĐÃ RÀ,"Polyline (762, 612)…(732, 582) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp",15,14,1,lane,-,shape_frame
+c08,-,ĐÃ RÀ,"Polygon 6 điểm: biên theo mặt đường lái được/vạch, không tràn lề rõ; đỉnh phẳng dừng sớm 50-70 px, ghi nhận không tính",20,19,0,drivable,-,shape_frame
+c08,-,ĐÃ RÀ,"Polyline (724, 572)…(706, 554) nằm trên vạch (lệch ≤5 px); R1/dashed/white khớp",20,19,1,lane,-,shape_frame
+c03,-,ĐÃ RÀ,Track nay có hộp trên biển thấy rõ ở mép trái; khớp ảnh,4,3,7,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,Track nay có hộp trên biển thấy rõ ở mép trái; khớp ảnh; occluded=1 do thân xe che phần dưới,4,3,8,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,Track nay có hộp trên biển thấy rõ ở mép trái; khớp ảnh,6,5,7,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,Track nay có hộp trên biển thấy rõ ở mép trái; khớp ảnh,6,5,8,traffic_sign,-,shape_frame
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 11.47 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",1-2,0-1,1,lane,-,pair
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 14.59 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",2-3,1-2,1,lane,-,pair
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 11.04 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",3-4,2-3,1,lane,-,pair
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 15.16 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",6-7,5-6,1,lane,-,pair
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 10.54 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",7-8,6-7,1,lane,-,pair
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 24.8 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",8-9,7-8,1,lane,-,pair
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 18.65 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",9-10,8-9,1,lane,-,pair
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 12.98 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",10-11,9-10,1,lane,-,pair
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 12.57 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",14-15,13-14,1,lane,-,pair
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 11.72 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",15-16,14-15,1,lane,-,pair
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 18.49 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",16-17,15-16,1,lane,-,pair
+c08,QCV-23,ĐÃ RÀ,"LOẠI cờ: máy đo 11.11 px, polyline nằm trên đúng đoạn vạch đứt ở cả hai frame (đoạn vạch trượt về gần ống kính do xe tiến)",17-18,16-17,1,lane,-,pair
+c08,QCV-23,LỖI,"XÁC NHẬN: nhảy 168.51 px do chuyển từ đoạn vạch đứt đã qua sang đoạn xa kế tiếp, không do xe di chuyển; Đức giữ nguyên coi là chuyển nét (không đồng ý hay phản đối hình dạng, giữ nhận định: ghi là QC1-05 mức chính)",4-5,3-4,1,lane,chính,pair
+c08,QCV-23,LỖI,"XÁC NHẬN: nhảy 170.79 px do chuyển từ đoạn vạch đứt đã qua sang đoạn xa kế tiếp, không do xe di chuyển; Đức giữ nguyên coi là chuyển nét (không đồng ý hay phản đối hình dạng, giữ nhận định: ghi là QC1-05 mức chính)",11-12,10-11,1,lane,chính,pair
+c08,QCV-23,LỖI,"XÁC NHẬN: nhảy 163.19 px do chuyển từ đoạn vạch đứt đã qua sang đoạn xa kế tiếp, không do xe di chuyển; Đức giữ nguyên coi là chuyển nét (không đồng ý hay phản đối hình dạng, giữ nhận định: ghi là QC1-05 mức chính)",18-19,17-18,1,lane,chính,pair
+c02,-,ĐÃ RÀ,"Lamp trên còn ánh đỏ mờ nhưng thấy được, color=red chấp nhận (sát biên red/unknown)",14,13,7,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,Hộp ôm đầu đèn (rộng ≈20 px) khớp,17,16,3,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,Hộp ôm đầu đèn (rộng ≈20 px) khớp,18,17,3,traffic_light,-,shape_frame
+c02,-,ĐÃ RÀ,Hộp ôm đầu đèn (rộng ≈20 px) khớp; occluded=1 đúng,19,18,3,traffic_light,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp trên vùng biển bị mũ bảo hiểm che, occluded=1 đúng",2,1,7,traffic_sign,-,shape_frame
+c03,-,ĐÃ RÀ,"Hộp trên vùng biển bị mũ bảo hiểm che, occluded=1 đúng",2,1,8,traffic_sign,-,shape_frame
+c07,,ĐÃ RÀ,"Hùng kiểm ảnh + overlay; không thấy lỗi chính/nặng. Chờ xác nhận, không tính lỗi: track 5 và 6 đầu xa (vệt mờ).",001/005/010/015/020,,,,,34 shape_frame
+c09,,ĐÃ RÀ,Hùng kiểm ảnh + overlay; không thấy lỗi chính/nặng.,001/005/010/015/020,,,,,15 shape_frame
+c10,,ĐÃ RÀ,"Hùng kiểm ảnh + overlay; không thấy lỗi chính/nặng. Track 1 là vạch đứt, polyline đi theo trục các nét.",001/005/010/015/020,,,,,17 shape_frame
+"c07,c09,c10",QCV-23,"SÀNG 20 CẶP, 0 XÁC NHẬN LỖI","check_video_tracks gắn 7+11+2 cặp (vạch đứt chuyển nét, c07 xml 8→9 229 px do đổi nét). Đối chiếu ảnh: polyline bám nét ở cả hai frame ở các mốc đã xem.",,,,,,pair
+"c02,c03,c04,c06,c08",QCV-21–24,15 CỜ c08 QCV-23; 0 CỜ CÁC CLIP CÒN LẠI,Thành xác nhận 3 cặp c08 là chuyển nét đứt; Đức giữ nguyên; c03 QCV-24 hết sau sửa.,,,,,,pair
+toan_nhom,TỔNG,RELEASE,"238 nhãn kiểm (172 Thành + 66 Hùng): 0 nặng, 0 chính (cách A). Cách B tính cả ca mơ hồ: 7 chính (2,9%, dưới 5%). c02 track 5: người kiểm xác nhận position=other đúng (xe quay chồng lên vạch), nên không tính 5 nặng. Ba phiếu CR đã được coach duyệt. Không còn câu hỏi làm đổi kết luận → Release.",,,,,,label

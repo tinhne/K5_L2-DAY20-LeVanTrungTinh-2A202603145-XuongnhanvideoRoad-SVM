@@ -1,0 +1,7 @@
+youtube_downloads/
+frames/
+raw/
+*.mp4
+*.webm
+contact_sheet.jpg
+__pycache__/

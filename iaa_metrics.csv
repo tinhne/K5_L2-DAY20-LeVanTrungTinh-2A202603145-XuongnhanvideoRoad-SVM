@@ -1,0 +1,831 @@
+section,scope,version,who,item,metric,value
+agreement,c01,v0,ann1-vs-ann2,drivable,a,20
+agreement,c01,v0,ann1-vs-ann2,drivable,b,20
+agreement,c01,v0,ann1-vs-ann2,drivable,matched,20
+agreement,c01,v0,ann1-vs-ann2,drivable,precision,1.0000
+agreement,c01,v0,ann1-vs-ann2,drivable,recall,1.0000
+agreement,c01,v0,ann1-vs-ann2,drivable,f1,1.0000
+agreement,c01,v0,ann1-vs-ann2,lane,a,20
+agreement,c01,v0,ann1-vs-ann2,lane,b,40
+agreement,c01,v0,ann1-vs-ann2,lane,matched,0
+agreement,c01,v0,ann1-vs-ann2,lane,precision,0.0000
+agreement,c01,v0,ann1-vs-ann2,lane,recall,0.0000
+agreement,c01,v0,ann1-vs-ann2,lane,f1,0.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_light,a,40
+agreement,c01,v0,ann1-vs-ann2,traffic_light,b,80
+agreement,c01,v0,ann1-vs-ann2,traffic_light,matched,35
+agreement,c01,v0,ann1-vs-ann2,traffic_light,precision,0.8750
+agreement,c01,v0,ann1-vs-ann2,traffic_light,recall,0.4375
+agreement,c01,v0,ann1-vs-ann2,traffic_light,f1,0.5833
+agreement,c01,v0,ann1-vs-ann2,traffic_sign,a,20
+agreement,c01,v0,ann1-vs-ann2,traffic_sign,b,20
+agreement,c01,v0,ann1-vs-ann2,traffic_sign,matched,20
+agreement,c01,v0,ann1-vs-ann2,traffic_sign,precision,1.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_sign,recall,1.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_sign,f1,1.0000
+agreement,c01,v0,ann1-vs-ann2,micro,a,100
+agreement,c01,v0,ann1-vs-ann2,micro,b,160
+agreement,c01,v0,ann1-vs-ann2,micro,matched,75
+agreement,c01,v0,ann1-vs-ann2,micro,precision,0.7500
+agreement,c01,v0,ann1-vs-ann2,micro,recall,0.4688
+agreement,c01,v0,ann1-vs-ann2,micro,f1,0.5769
+agreement,c01,v0,ann1-vs-ann2,drivable.area_type,pairs,20
+agreement,c01,v0,ann1-vs-ann2,drivable.area_type,missing,0
+agreement,c01,v0,ann1-vs-ann2,drivable.area_type,raw_agreement,1.0000
+agreement,c01,v0,ann1-vs-ann2,drivable.area_type,kappa,
+agreement,c01,v0,ann1-vs-ann2,drivable.area_type,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v0,ann1-vs-ann2,drivable.occluded,pairs,20
+agreement,c01,v0,ann1-vs-ann2,drivable.occluded,missing,0
+agreement,c01,v0,ann1-vs-ann2,drivable.occluded,raw_agreement,1.0000
+agreement,c01,v0,ann1-vs-ann2,drivable.occluded,kappa,
+agreement,c01,v0,ann1-vs-ann2,drivable.occluded,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v0,ann1-vs-ann2,traffic_light.color,pairs,35
+agreement,c01,v0,ann1-vs-ann2,traffic_light.color,missing,0
+agreement,c01,v0,ann1-vs-ann2,traffic_light.color,raw_agreement,1.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_light.color,kappa,
+agreement,c01,v0,ann1-vs-ann2,traffic_light.color,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v0,ann1-vs-ann2,traffic_light.edge_zone,pairs,35
+agreement,c01,v0,ann1-vs-ann2,traffic_light.edge_zone,missing,0
+agreement,c01,v0,ann1-vs-ann2,traffic_light.edge_zone,raw_agreement,1.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_light.edge_zone,kappa,
+agreement,c01,v0,ann1-vs-ann2,traffic_light.edge_zone,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v0,ann1-vs-ann2,traffic_light.facing,pairs,35
+agreement,c01,v0,ann1-vs-ann2,traffic_light.facing,missing,0
+agreement,c01,v0,ann1-vs-ann2,traffic_light.facing,raw_agreement,1.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_light.facing,kappa,
+agreement,c01,v0,ann1-vs-ann2,traffic_light.facing,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v0,ann1-vs-ann2,traffic_light.occluded,pairs,35
+agreement,c01,v0,ann1-vs-ann2,traffic_light.occluded,missing,0
+agreement,c01,v0,ann1-vs-ann2,traffic_light.occluded,raw_agreement,1.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_light.occluded,kappa,
+agreement,c01,v0,ann1-vs-ann2,traffic_light.occluded,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v0,ann1-vs-ann2,traffic_light.type,pairs,35
+agreement,c01,v0,ann1-vs-ann2,traffic_light.type,missing,0
+agreement,c01,v0,ann1-vs-ann2,traffic_light.type,raw_agreement,1.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_light.type,kappa,
+agreement,c01,v0,ann1-vs-ann2,traffic_light.type,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.edge_zone,pairs,20
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.edge_zone,missing,0
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.edge_zone,raw_agreement,1.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.edge_zone,kappa,
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.edge_zone,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.facing,pairs,20
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.facing,missing,0
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.facing,raw_agreement,1.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.facing,kappa,
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.facing,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.group,pairs,20
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.group,missing,0
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.group,raw_agreement,1.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.group,kappa,
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.group,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.occluded,pairs,20
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.occluded,missing,0
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.occluded,raw_agreement,1.0000
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.occluded,kappa,
+agreement,c01,v0,ann1-vs-ann2,traffic_sign.occluded,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v0,ann1-vs-ann2,lane,pairs_by_position,20
+agreement,c01,v0,ann1-vs-ann2,lane,mean_px,55.5519
+agreement,c01,v0,ann1-vs-ann2,lane,within_5px,0
+agreement,c01,v0,ann1-vs-ann2,lane,threshold_px,5
+agreement,c01,v0,ann1-vs-ann2,lane,mean_px_gate_matched_pairs,
+agreement,c01,v0,ann1-vs-ann2,lane,gate_matched_pairs,0
+agreement,c01,v0,ann1-vs-ann2,id_switch,ann1_rel_ann2,0
+agreement,c01,v0,ann1-vs-ann2,id_switch,ann2_rel_ann1,0
+agreement,c01,v1,ann1-vs-ann2,drivable,a,20
+agreement,c01,v1,ann1-vs-ann2,drivable,b,20
+agreement,c01,v1,ann1-vs-ann2,drivable,matched,20
+agreement,c01,v1,ann1-vs-ann2,drivable,precision,1.0000
+agreement,c01,v1,ann1-vs-ann2,drivable,recall,1.0000
+agreement,c01,v1,ann1-vs-ann2,drivable,f1,1.0000
+agreement,c01,v1,ann1-vs-ann2,lane,a,26
+agreement,c01,v1,ann1-vs-ann2,lane,b,40
+agreement,c01,v1,ann1-vs-ann2,lane,matched,3
+agreement,c01,v1,ann1-vs-ann2,lane,precision,0.1154
+agreement,c01,v1,ann1-vs-ann2,lane,recall,0.0750
+agreement,c01,v1,ann1-vs-ann2,lane,f1,0.0909
+agreement,c01,v1,ann1-vs-ann2,traffic_light,a,80
+agreement,c01,v1,ann1-vs-ann2,traffic_light,b,80
+agreement,c01,v1,ann1-vs-ann2,traffic_light,matched,35
+agreement,c01,v1,ann1-vs-ann2,traffic_light,precision,0.4375
+agreement,c01,v1,ann1-vs-ann2,traffic_light,recall,0.4375
+agreement,c01,v1,ann1-vs-ann2,traffic_light,f1,0.4375
+agreement,c01,v1,ann1-vs-ann2,traffic_sign,a,20
+agreement,c01,v1,ann1-vs-ann2,traffic_sign,b,20
+agreement,c01,v1,ann1-vs-ann2,traffic_sign,matched,20
+agreement,c01,v1,ann1-vs-ann2,traffic_sign,precision,1.0000
+agreement,c01,v1,ann1-vs-ann2,traffic_sign,recall,1.0000
+agreement,c01,v1,ann1-vs-ann2,traffic_sign,f1,1.0000
+agreement,c01,v1,ann1-vs-ann2,micro,a,146
+agreement,c01,v1,ann1-vs-ann2,micro,b,160
+agreement,c01,v1,ann1-vs-ann2,micro,matched,78
+agreement,c01,v1,ann1-vs-ann2,micro,precision,0.5342
+agreement,c01,v1,ann1-vs-ann2,micro,recall,0.4875
+agreement,c01,v1,ann1-vs-ann2,micro,f1,0.5098
+agreement,c01,v1,ann1-vs-ann2,drivable.area_type,pairs,20
+agreement,c01,v1,ann1-vs-ann2,drivable.area_type,missing,0
+agreement,c01,v1,ann1-vs-ann2,drivable.area_type,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,drivable.area_type,kappa,
+agreement,c01,v1,ann1-vs-ann2,drivable.area_type,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,drivable.occluded,pairs,20
+agreement,c01,v1,ann1-vs-ann2,drivable.occluded,missing,0
+agreement,c01,v1,ann1-vs-ann2,drivable.occluded,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,drivable.occluded,kappa,
+agreement,c01,v1,ann1-vs-ann2,drivable.occluded,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,lane.color,pairs,3
+agreement,c01,v1,ann1-vs-ann2,lane.color,missing,0
+agreement,c01,v1,ann1-vs-ann2,lane.color,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,lane.color,kappa,
+agreement,c01,v1,ann1-vs-ann2,lane.color,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,lane.kind,pairs,3
+agreement,c01,v1,ann1-vs-ann2,lane.kind,missing,0
+agreement,c01,v1,ann1-vs-ann2,lane.kind,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,lane.kind,kappa,
+agreement,c01,v1,ann1-vs-ann2,lane.kind,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,lane.occluded,pairs,3
+agreement,c01,v1,ann1-vs-ann2,lane.occluded,missing,0
+agreement,c01,v1,ann1-vs-ann2,lane.occluded,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,lane.occluded,kappa,1.0000
+agreement,c01,v1,ann1-vs-ann2,lane.occluded,kappa_note,
+agreement,c01,v1,ann1-vs-ann2,lane.position,pairs,3
+agreement,c01,v1,ann1-vs-ann2,lane.position,missing,0
+agreement,c01,v1,ann1-vs-ann2,lane.position,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,lane.position,kappa,
+agreement,c01,v1,ann1-vs-ann2,lane.position,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,lane.style,pairs,3
+agreement,c01,v1,ann1-vs-ann2,lane.style,missing,0
+agreement,c01,v1,ann1-vs-ann2,lane.style,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,lane.style,kappa,
+agreement,c01,v1,ann1-vs-ann2,lane.style,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,traffic_light.color,pairs,35
+agreement,c01,v1,ann1-vs-ann2,traffic_light.color,missing,0
+agreement,c01,v1,ann1-vs-ann2,traffic_light.color,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,traffic_light.color,kappa,
+agreement,c01,v1,ann1-vs-ann2,traffic_light.color,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,traffic_light.edge_zone,pairs,35
+agreement,c01,v1,ann1-vs-ann2,traffic_light.edge_zone,missing,0
+agreement,c01,v1,ann1-vs-ann2,traffic_light.edge_zone,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,traffic_light.edge_zone,kappa,
+agreement,c01,v1,ann1-vs-ann2,traffic_light.edge_zone,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,traffic_light.facing,pairs,35
+agreement,c01,v1,ann1-vs-ann2,traffic_light.facing,missing,0
+agreement,c01,v1,ann1-vs-ann2,traffic_light.facing,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,traffic_light.facing,kappa,
+agreement,c01,v1,ann1-vs-ann2,traffic_light.facing,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,traffic_light.occluded,pairs,35
+agreement,c01,v1,ann1-vs-ann2,traffic_light.occluded,missing,0
+agreement,c01,v1,ann1-vs-ann2,traffic_light.occluded,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,traffic_light.occluded,kappa,
+agreement,c01,v1,ann1-vs-ann2,traffic_light.occluded,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,traffic_light.type,pairs,35
+agreement,c01,v1,ann1-vs-ann2,traffic_light.type,missing,0
+agreement,c01,v1,ann1-vs-ann2,traffic_light.type,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,traffic_light.type,kappa,
+agreement,c01,v1,ann1-vs-ann2,traffic_light.type,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.edge_zone,pairs,20
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.edge_zone,missing,0
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.edge_zone,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.edge_zone,kappa,
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.edge_zone,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.facing,pairs,20
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.facing,missing,0
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.facing,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.facing,kappa,
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.facing,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.group,pairs,20
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.group,missing,0
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.group,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.group,kappa,
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.group,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.occluded,pairs,20
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.occluded,missing,0
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.occluded,raw_agreement,1.0000
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.occluded,kappa,
+agreement,c01,v1,ann1-vs-ann2,traffic_sign.occluded,kappa_note,không xác định vì chỉ một giá trị
+agreement,c01,v1,ann1-vs-ann2,lane,pairs_by_position,26
+agreement,c01,v1,ann1-vs-ann2,lane,mean_px,44.1784
+agreement,c01,v1,ann1-vs-ann2,lane,within_5px,3
+agreement,c01,v1,ann1-vs-ann2,lane,threshold_px,5
+agreement,c01,v1,ann1-vs-ann2,lane,mean_px_gate_matched_pairs,3.5928
+agreement,c01,v1,ann1-vs-ann2,lane,gate_matched_pairs,3
+agreement,c01,v1,ann1-vs-ann2,id_switch,ann1_rel_ann2,0
+agreement,c01,v1,ann1-vs-ann2,id_switch,ann2_rel_ann1,0
+agreement,c05,v0,ann1-vs-ann2,drivable,a,20
+agreement,c05,v0,ann1-vs-ann2,drivable,b,20
+agreement,c05,v0,ann1-vs-ann2,drivable,matched,20
+agreement,c05,v0,ann1-vs-ann2,drivable,precision,1.0000
+agreement,c05,v0,ann1-vs-ann2,drivable,recall,1.0000
+agreement,c05,v0,ann1-vs-ann2,drivable,f1,1.0000
+agreement,c05,v0,ann1-vs-ann2,traffic_sign,a,0
+agreement,c05,v0,ann1-vs-ann2,traffic_sign,b,20
+agreement,c05,v0,ann1-vs-ann2,traffic_sign,matched,0
+agreement,c05,v0,ann1-vs-ann2,traffic_sign,precision,
+agreement,c05,v0,ann1-vs-ann2,traffic_sign,recall,0.0000
+agreement,c05,v0,ann1-vs-ann2,traffic_sign,f1,0.0000
+agreement,c05,v0,ann1-vs-ann2,micro,a,20
+agreement,c05,v0,ann1-vs-ann2,micro,b,40
+agreement,c05,v0,ann1-vs-ann2,micro,matched,20
+agreement,c05,v0,ann1-vs-ann2,micro,precision,1.0000
+agreement,c05,v0,ann1-vs-ann2,micro,recall,0.5000
+agreement,c05,v0,ann1-vs-ann2,micro,f1,0.6667
+agreement,c05,v0,ann1-vs-ann2,drivable.area_type,pairs,20
+agreement,c05,v0,ann1-vs-ann2,drivable.area_type,missing,0
+agreement,c05,v0,ann1-vs-ann2,drivable.area_type,raw_agreement,1.0000
+agreement,c05,v0,ann1-vs-ann2,drivable.area_type,kappa,
+agreement,c05,v0,ann1-vs-ann2,drivable.area_type,kappa_note,không xác định vì chỉ một giá trị
+agreement,c05,v0,ann1-vs-ann2,drivable.occluded,pairs,20
+agreement,c05,v0,ann1-vs-ann2,drivable.occluded,missing,0
+agreement,c05,v0,ann1-vs-ann2,drivable.occluded,raw_agreement,0.8000
+agreement,c05,v0,ann1-vs-ann2,drivable.occluded,kappa,0.0000
+agreement,c05,v0,ann1-vs-ann2,drivable.occluded,kappa_note,
+agreement,c05,v0,ann1-vs-ann2,lane,pairs_by_position,0
+agreement,c05,v0,ann1-vs-ann2,lane,mean_px,
+agreement,c05,v0,ann1-vs-ann2,lane,within_5px,0
+agreement,c05,v0,ann1-vs-ann2,lane,threshold_px,5
+agreement,c05,v0,ann1-vs-ann2,lane,mean_px_gate_matched_pairs,
+agreement,c05,v0,ann1-vs-ann2,lane,gate_matched_pairs,0
+agreement,c05,v0,ann1-vs-ann2,id_switch,ann1_rel_ann2,0
+agreement,c05,v0,ann1-vs-ann2,id_switch,ann2_rel_ann1,0
+agreement,c05,v1,ann1-vs-ann2,drivable,a,20
+agreement,c05,v1,ann1-vs-ann2,drivable,b,20
+agreement,c05,v1,ann1-vs-ann2,drivable,matched,20
+agreement,c05,v1,ann1-vs-ann2,drivable,precision,1.0000
+agreement,c05,v1,ann1-vs-ann2,drivable,recall,1.0000
+agreement,c05,v1,ann1-vs-ann2,drivable,f1,1.0000
+agreement,c05,v1,ann1-vs-ann2,traffic_sign,a,0
+agreement,c05,v1,ann1-vs-ann2,traffic_sign,b,20
+agreement,c05,v1,ann1-vs-ann2,traffic_sign,matched,0
+agreement,c05,v1,ann1-vs-ann2,traffic_sign,precision,
+agreement,c05,v1,ann1-vs-ann2,traffic_sign,recall,0.0000
+agreement,c05,v1,ann1-vs-ann2,traffic_sign,f1,0.0000
+agreement,c05,v1,ann1-vs-ann2,micro,a,20
+agreement,c05,v1,ann1-vs-ann2,micro,b,40
+agreement,c05,v1,ann1-vs-ann2,micro,matched,20
+agreement,c05,v1,ann1-vs-ann2,micro,precision,1.0000
+agreement,c05,v1,ann1-vs-ann2,micro,recall,0.5000
+agreement,c05,v1,ann1-vs-ann2,micro,f1,0.6667
+agreement,c05,v1,ann1-vs-ann2,drivable.area_type,pairs,20
+agreement,c05,v1,ann1-vs-ann2,drivable.area_type,missing,0
+agreement,c05,v1,ann1-vs-ann2,drivable.area_type,raw_agreement,1.0000
+agreement,c05,v1,ann1-vs-ann2,drivable.area_type,kappa,
+agreement,c05,v1,ann1-vs-ann2,drivable.area_type,kappa_note,không xác định vì chỉ một giá trị
+agreement,c05,v1,ann1-vs-ann2,drivable.occluded,pairs,20
+agreement,c05,v1,ann1-vs-ann2,drivable.occluded,missing,0
+agreement,c05,v1,ann1-vs-ann2,drivable.occluded,raw_agreement,1.0000
+agreement,c05,v1,ann1-vs-ann2,drivable.occluded,kappa,1.0000
+agreement,c05,v1,ann1-vs-ann2,drivable.occluded,kappa_note,
+agreement,c05,v1,ann1-vs-ann2,lane,pairs_by_position,0
+agreement,c05,v1,ann1-vs-ann2,lane,mean_px,
+agreement,c05,v1,ann1-vs-ann2,lane,within_5px,0
+agreement,c05,v1,ann1-vs-ann2,lane,threshold_px,5
+agreement,c05,v1,ann1-vs-ann2,lane,mean_px_gate_matched_pairs,
+agreement,c05,v1,ann1-vs-ann2,lane,gate_matched_pairs,0
+agreement,c05,v1,ann1-vs-ann2,id_switch,ann1_rel_ann2,0
+agreement,c05,v1,ann1-vs-ann2,id_switch,ann2_rel_ann1,0
+agreement,40 frame,v0,ann1-vs-ann2,drivable,a,40
+agreement,40 frame,v0,ann1-vs-ann2,drivable,b,40
+agreement,40 frame,v0,ann1-vs-ann2,drivable,matched,40
+agreement,40 frame,v0,ann1-vs-ann2,drivable,precision,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,drivable,recall,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,drivable,f1,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,lane,a,20
+agreement,40 frame,v0,ann1-vs-ann2,lane,b,40
+agreement,40 frame,v0,ann1-vs-ann2,lane,matched,0
+agreement,40 frame,v0,ann1-vs-ann2,lane,precision,0.0000
+agreement,40 frame,v0,ann1-vs-ann2,lane,recall,0.0000
+agreement,40 frame,v0,ann1-vs-ann2,lane,f1,0.0000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light,a,40
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light,b,80
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light,matched,35
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light,precision,0.8750
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light,recall,0.4375
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light,f1,0.5833
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign,a,20
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign,b,40
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign,matched,20
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign,precision,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign,recall,0.5000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign,f1,0.6667
+agreement,40 frame,v0,ann1-vs-ann2,micro,a,120
+agreement,40 frame,v0,ann1-vs-ann2,micro,b,200
+agreement,40 frame,v0,ann1-vs-ann2,micro,matched,95
+agreement,40 frame,v0,ann1-vs-ann2,micro,precision,0.7917
+agreement,40 frame,v0,ann1-vs-ann2,micro,recall,0.4750
+agreement,40 frame,v0,ann1-vs-ann2,micro,f1,0.5938
+agreement,40 frame,v0,ann1-vs-ann2,drivable.area_type,pairs,40
+agreement,40 frame,v0,ann1-vs-ann2,drivable.area_type,missing,0
+agreement,40 frame,v0,ann1-vs-ann2,drivable.area_type,raw_agreement,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,drivable.area_type,kappa,
+agreement,40 frame,v0,ann1-vs-ann2,drivable.area_type,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v0,ann1-vs-ann2,drivable.occluded,pairs,40
+agreement,40 frame,v0,ann1-vs-ann2,drivable.occluded,missing,0
+agreement,40 frame,v0,ann1-vs-ann2,drivable.occluded,raw_agreement,0.9000
+agreement,40 frame,v0,ann1-vs-ann2,drivable.occluded,kappa,0.0000
+agreement,40 frame,v0,ann1-vs-ann2,drivable.occluded,kappa_note,
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.color,pairs,35
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.color,missing,0
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.color,raw_agreement,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.color,kappa,
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.color,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.edge_zone,pairs,35
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.edge_zone,missing,0
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.edge_zone,raw_agreement,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.edge_zone,kappa,
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.edge_zone,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.facing,pairs,35
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.facing,missing,0
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.facing,raw_agreement,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.facing,kappa,
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.facing,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.occluded,pairs,35
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.occluded,missing,0
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.occluded,raw_agreement,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.occluded,kappa,
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.occluded,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.type,pairs,35
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.type,missing,0
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.type,raw_agreement,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.type,kappa,
+agreement,40 frame,v0,ann1-vs-ann2,traffic_light.type,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.edge_zone,pairs,20
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.edge_zone,missing,0
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.edge_zone,raw_agreement,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.edge_zone,kappa,
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.edge_zone,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.facing,pairs,20
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.facing,missing,0
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.facing,raw_agreement,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.facing,kappa,
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.facing,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.group,pairs,20
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.group,missing,0
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.group,raw_agreement,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.group,kappa,
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.group,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.occluded,pairs,20
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.occluded,missing,0
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.occluded,raw_agreement,1.0000
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.occluded,kappa,
+agreement,40 frame,v0,ann1-vs-ann2,traffic_sign.occluded,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v0,ann1-vs-ann2,lane,pairs_by_position,20
+agreement,40 frame,v0,ann1-vs-ann2,lane,mean_px,55.5519
+agreement,40 frame,v0,ann1-vs-ann2,lane,within_5px,0
+agreement,40 frame,v0,ann1-vs-ann2,lane,threshold_px,5
+agreement,40 frame,v0,ann1-vs-ann2,lane,mean_px_gate_matched_pairs,
+agreement,40 frame,v0,ann1-vs-ann2,lane,gate_matched_pairs,0
+agreement,40 frame,v0,ann1-vs-ann2,id_switch,ann1_rel_ann2,0
+agreement,40 frame,v0,ann1-vs-ann2,id_switch,ann2_rel_ann1,0
+agreement,40 frame,v1,ann1-vs-ann2,drivable,a,40
+agreement,40 frame,v1,ann1-vs-ann2,drivable,b,40
+agreement,40 frame,v1,ann1-vs-ann2,drivable,matched,40
+agreement,40 frame,v1,ann1-vs-ann2,drivable,precision,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,drivable,recall,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,drivable,f1,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,lane,a,26
+agreement,40 frame,v1,ann1-vs-ann2,lane,b,40
+agreement,40 frame,v1,ann1-vs-ann2,lane,matched,3
+agreement,40 frame,v1,ann1-vs-ann2,lane,precision,0.1154
+agreement,40 frame,v1,ann1-vs-ann2,lane,recall,0.0750
+agreement,40 frame,v1,ann1-vs-ann2,lane,f1,0.0909
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light,a,80
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light,b,80
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light,matched,35
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light,precision,0.4375
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light,recall,0.4375
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light,f1,0.4375
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign,a,20
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign,b,40
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign,matched,20
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign,precision,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign,recall,0.5000
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign,f1,0.6667
+agreement,40 frame,v1,ann1-vs-ann2,micro,a,166
+agreement,40 frame,v1,ann1-vs-ann2,micro,b,200
+agreement,40 frame,v1,ann1-vs-ann2,micro,matched,98
+agreement,40 frame,v1,ann1-vs-ann2,micro,precision,0.5904
+agreement,40 frame,v1,ann1-vs-ann2,micro,recall,0.4900
+agreement,40 frame,v1,ann1-vs-ann2,micro,f1,0.5355
+agreement,40 frame,v1,ann1-vs-ann2,drivable.area_type,pairs,40
+agreement,40 frame,v1,ann1-vs-ann2,drivable.area_type,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,drivable.area_type,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,drivable.area_type,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,drivable.area_type,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,drivable.occluded,pairs,40
+agreement,40 frame,v1,ann1-vs-ann2,drivable.occluded,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,drivable.occluded,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,drivable.occluded,kappa,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,drivable.occluded,kappa_note,
+agreement,40 frame,v1,ann1-vs-ann2,lane.color,pairs,3
+agreement,40 frame,v1,ann1-vs-ann2,lane.color,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,lane.color,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,lane.color,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,lane.color,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,lane.kind,pairs,3
+agreement,40 frame,v1,ann1-vs-ann2,lane.kind,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,lane.kind,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,lane.kind,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,lane.kind,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,lane.occluded,pairs,3
+agreement,40 frame,v1,ann1-vs-ann2,lane.occluded,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,lane.occluded,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,lane.occluded,kappa,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,lane.occluded,kappa_note,
+agreement,40 frame,v1,ann1-vs-ann2,lane.position,pairs,3
+agreement,40 frame,v1,ann1-vs-ann2,lane.position,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,lane.position,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,lane.position,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,lane.position,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,lane.style,pairs,3
+agreement,40 frame,v1,ann1-vs-ann2,lane.style,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,lane.style,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,lane.style,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,lane.style,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.color,pairs,35
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.color,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.color,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.color,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.color,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.edge_zone,pairs,35
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.edge_zone,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.edge_zone,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.edge_zone,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.edge_zone,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.facing,pairs,35
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.facing,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.facing,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.facing,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.facing,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.occluded,pairs,35
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.occluded,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.occluded,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.occluded,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.occluded,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.type,pairs,35
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.type,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.type,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.type,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,traffic_light.type,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.edge_zone,pairs,20
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.edge_zone,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.edge_zone,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.edge_zone,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.edge_zone,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.facing,pairs,20
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.facing,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.facing,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.facing,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.facing,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.group,pairs,20
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.group,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.group,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.group,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.group,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.occluded,pairs,20
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.occluded,missing,0
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.occluded,raw_agreement,1.0000
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.occluded,kappa,
+agreement,40 frame,v1,ann1-vs-ann2,traffic_sign.occluded,kappa_note,không xác định vì chỉ một giá trị
+agreement,40 frame,v1,ann1-vs-ann2,lane,pairs_by_position,26
+agreement,40 frame,v1,ann1-vs-ann2,lane,mean_px,44.1784
+agreement,40 frame,v1,ann1-vs-ann2,lane,within_5px,3
+agreement,40 frame,v1,ann1-vs-ann2,lane,threshold_px,5
+agreement,40 frame,v1,ann1-vs-ann2,lane,mean_px_gate_matched_pairs,3.5928
+agreement,40 frame,v1,ann1-vs-ann2,lane,gate_matched_pairs,3
+agreement,40 frame,v1,ann1-vs-ann2,id_switch,ann1_rel_ann2,0
+agreement,40 frame,v1,ann1-vs-ann2,id_switch,ann2_rel_ann1,0
+quality_vs_gold,c01,v0,ann1,drivable,a,20
+quality_vs_gold,c01,v0,ann1,drivable,b,20
+quality_vs_gold,c01,v0,ann1,drivable,matched,6
+quality_vs_gold,c01,v0,ann1,drivable,precision,0.3000
+quality_vs_gold,c01,v0,ann1,drivable,recall,0.3000
+quality_vs_gold,c01,v0,ann1,drivable,f1,0.3000
+quality_vs_gold,c01,v0,ann1,lane,a,20
+quality_vs_gold,c01,v0,ann1,lane,b,40
+quality_vs_gold,c01,v0,ann1,lane,matched,0
+quality_vs_gold,c01,v0,ann1,lane,precision,0.0000
+quality_vs_gold,c01,v0,ann1,lane,recall,0.0000
+quality_vs_gold,c01,v0,ann1,lane,f1,0.0000
+quality_vs_gold,c01,v0,ann1,traffic_light,a,40
+quality_vs_gold,c01,v0,ann1,traffic_light,b,60
+quality_vs_gold,c01,v0,ann1,traffic_light,matched,20
+quality_vs_gold,c01,v0,ann1,traffic_light,precision,0.5000
+quality_vs_gold,c01,v0,ann1,traffic_light,recall,0.3333
+quality_vs_gold,c01,v0,ann1,traffic_light,f1,0.4000
+quality_vs_gold,c01,v0,ann1,traffic_sign,a,20
+quality_vs_gold,c01,v0,ann1,traffic_sign,b,20
+quality_vs_gold,c01,v0,ann1,traffic_sign,matched,20
+quality_vs_gold,c01,v0,ann1,traffic_sign,precision,1.0000
+quality_vs_gold,c01,v0,ann1,traffic_sign,recall,1.0000
+quality_vs_gold,c01,v0,ann1,traffic_sign,f1,1.0000
+quality_vs_gold,c01,v0,ann1,micro,a,100
+quality_vs_gold,c01,v0,ann1,micro,b,140
+quality_vs_gold,c01,v0,ann1,micro,matched,46
+quality_vs_gold,c01,v0,ann1,micro,precision,0.4600
+quality_vs_gold,c01,v0,ann1,micro,recall,0.3286
+quality_vs_gold,c01,v0,ann1,micro,f1,0.3833
+flicker,c01,v0,ann1,vs_gold,confirmed,0
+flicker,c01,v0,ann1,vs_gold,transitions_checked,181
+flicker,c01,v0,ann1,raw_xml_changes,total,0
+quality_vs_gold,c01,v0,ann2,drivable,a,20
+quality_vs_gold,c01,v0,ann2,drivable,b,20
+quality_vs_gold,c01,v0,ann2,drivable,matched,0
+quality_vs_gold,c01,v0,ann2,drivable,precision,0.0000
+quality_vs_gold,c01,v0,ann2,drivable,recall,0.0000
+quality_vs_gold,c01,v0,ann2,drivable,f1,0.0000
+quality_vs_gold,c01,v0,ann2,lane,a,40
+quality_vs_gold,c01,v0,ann2,lane,b,40
+quality_vs_gold,c01,v0,ann2,lane,matched,20
+quality_vs_gold,c01,v0,ann2,lane,precision,0.5000
+quality_vs_gold,c01,v0,ann2,lane,recall,0.5000
+quality_vs_gold,c01,v0,ann2,lane,f1,0.5000
+quality_vs_gold,c01,v0,ann2,traffic_light,a,80
+quality_vs_gold,c01,v0,ann2,traffic_light,b,60
+quality_vs_gold,c01,v0,ann2,traffic_light,matched,17
+quality_vs_gold,c01,v0,ann2,traffic_light,precision,0.2125
+quality_vs_gold,c01,v0,ann2,traffic_light,recall,0.2833
+quality_vs_gold,c01,v0,ann2,traffic_light,f1,0.2429
+quality_vs_gold,c01,v0,ann2,traffic_sign,a,20
+quality_vs_gold,c01,v0,ann2,traffic_sign,b,20
+quality_vs_gold,c01,v0,ann2,traffic_sign,matched,20
+quality_vs_gold,c01,v0,ann2,traffic_sign,precision,1.0000
+quality_vs_gold,c01,v0,ann2,traffic_sign,recall,1.0000
+quality_vs_gold,c01,v0,ann2,traffic_sign,f1,1.0000
+quality_vs_gold,c01,v0,ann2,micro,a,160
+quality_vs_gold,c01,v0,ann2,micro,b,140
+quality_vs_gold,c01,v0,ann2,micro,matched,57
+quality_vs_gold,c01,v0,ann2,micro,precision,0.3563
+quality_vs_gold,c01,v0,ann2,micro,recall,0.4071
+quality_vs_gold,c01,v0,ann2,micro,f1,0.3800
+flicker,c01,v0,ann2,vs_gold,confirmed,0
+flicker,c01,v0,ann2,vs_gold,transitions_checked,245
+flicker,c01,v0,ann2,raw_xml_changes,total,0
+quality_vs_gold,c01,v1,ann1,drivable,a,20
+quality_vs_gold,c01,v1,ann1,drivable,b,20
+quality_vs_gold,c01,v1,ann1,drivable,matched,6
+quality_vs_gold,c01,v1,ann1,drivable,precision,0.3000
+quality_vs_gold,c01,v1,ann1,drivable,recall,0.3000
+quality_vs_gold,c01,v1,ann1,drivable,f1,0.3000
+quality_vs_gold,c01,v1,ann1,lane,a,26
+quality_vs_gold,c01,v1,ann1,lane,b,40
+quality_vs_gold,c01,v1,ann1,lane,matched,3
+quality_vs_gold,c01,v1,ann1,lane,precision,0.1154
+quality_vs_gold,c01,v1,ann1,lane,recall,0.0750
+quality_vs_gold,c01,v1,ann1,lane,f1,0.0909
+quality_vs_gold,c01,v1,ann1,traffic_light,a,80
+quality_vs_gold,c01,v1,ann1,traffic_light,b,60
+quality_vs_gold,c01,v1,ann1,traffic_light,matched,60
+quality_vs_gold,c01,v1,ann1,traffic_light,precision,0.7500
+quality_vs_gold,c01,v1,ann1,traffic_light,recall,1.0000
+quality_vs_gold,c01,v1,ann1,traffic_light,f1,0.8571
+quality_vs_gold,c01,v1,ann1,traffic_sign,a,20
+quality_vs_gold,c01,v1,ann1,traffic_sign,b,20
+quality_vs_gold,c01,v1,ann1,traffic_sign,matched,20
+quality_vs_gold,c01,v1,ann1,traffic_sign,precision,1.0000
+quality_vs_gold,c01,v1,ann1,traffic_sign,recall,1.0000
+quality_vs_gold,c01,v1,ann1,traffic_sign,f1,1.0000
+quality_vs_gold,c01,v1,ann1,micro,a,146
+quality_vs_gold,c01,v1,ann1,micro,b,140
+quality_vs_gold,c01,v1,ann1,micro,matched,89
+quality_vs_gold,c01,v1,ann1,micro,precision,0.6096
+quality_vs_gold,c01,v1,ann1,micro,recall,0.6357
+quality_vs_gold,c01,v1,ann1,micro,f1,0.6224
+flicker,c01,v1,ann1,vs_gold,confirmed,0
+flicker,c01,v1,ann1,vs_gold,transitions_checked,380
+flicker,c01,v1,ann1,raw_xml_changes,total,1
+quality_vs_gold,c01,v1,ann2,drivable,a,20
+quality_vs_gold,c01,v1,ann2,drivable,b,20
+quality_vs_gold,c01,v1,ann2,drivable,matched,0
+quality_vs_gold,c01,v1,ann2,drivable,precision,0.0000
+quality_vs_gold,c01,v1,ann2,drivable,recall,0.0000
+quality_vs_gold,c01,v1,ann2,drivable,f1,0.0000
+quality_vs_gold,c01,v1,ann2,lane,a,40
+quality_vs_gold,c01,v1,ann2,lane,b,40
+quality_vs_gold,c01,v1,ann2,lane,matched,40
+quality_vs_gold,c01,v1,ann2,lane,precision,1.0000
+quality_vs_gold,c01,v1,ann2,lane,recall,1.0000
+quality_vs_gold,c01,v1,ann2,lane,f1,1.0000
+quality_vs_gold,c01,v1,ann2,traffic_light,a,80
+quality_vs_gold,c01,v1,ann2,traffic_light,b,60
+quality_vs_gold,c01,v1,ann2,traffic_light,matched,17
+quality_vs_gold,c01,v1,ann2,traffic_light,precision,0.2125
+quality_vs_gold,c01,v1,ann2,traffic_light,recall,0.2833
+quality_vs_gold,c01,v1,ann2,traffic_light,f1,0.2429
+quality_vs_gold,c01,v1,ann2,traffic_sign,a,20
+quality_vs_gold,c01,v1,ann2,traffic_sign,b,20
+quality_vs_gold,c01,v1,ann2,traffic_sign,matched,20
+quality_vs_gold,c01,v1,ann2,traffic_sign,precision,1.0000
+quality_vs_gold,c01,v1,ann2,traffic_sign,recall,1.0000
+quality_vs_gold,c01,v1,ann2,traffic_sign,f1,1.0000
+quality_vs_gold,c01,v1,ann2,micro,a,160
+quality_vs_gold,c01,v1,ann2,micro,b,140
+quality_vs_gold,c01,v1,ann2,micro,matched,77
+quality_vs_gold,c01,v1,ann2,micro,precision,0.4813
+quality_vs_gold,c01,v1,ann2,micro,recall,0.5500
+quality_vs_gold,c01,v1,ann2,micro,f1,0.5133
+flicker,c01,v1,ann2,vs_gold,confirmed,0
+flicker,c01,v1,ann2,vs_gold,transitions_checked,339
+flicker,c01,v1,ann2,raw_xml_changes,total,1
+quality_vs_gold,c05,v0,ann1,drivable,a,20
+quality_vs_gold,c05,v0,ann1,drivable,b,20
+quality_vs_gold,c05,v0,ann1,drivable,matched,20
+quality_vs_gold,c05,v0,ann1,drivable,precision,1.0000
+quality_vs_gold,c05,v0,ann1,drivable,recall,1.0000
+quality_vs_gold,c05,v0,ann1,drivable,f1,1.0000
+quality_vs_gold,c05,v0,ann1,micro,a,20
+quality_vs_gold,c05,v0,ann1,micro,b,20
+quality_vs_gold,c05,v0,ann1,micro,matched,20
+quality_vs_gold,c05,v0,ann1,micro,precision,1.0000
+quality_vs_gold,c05,v0,ann1,micro,recall,1.0000
+quality_vs_gold,c05,v0,ann1,micro,f1,1.0000
+flicker,c05,v0,ann1,vs_gold,confirmed,0
+flicker,c05,v0,ann1,vs_gold,transitions_checked,37
+flicker,c05,v0,ann1,raw_xml_changes,total,1
+quality_vs_gold,c05,v0,ann2,drivable,a,20
+quality_vs_gold,c05,v0,ann2,drivable,b,20
+quality_vs_gold,c05,v0,ann2,drivable,matched,20
+quality_vs_gold,c05,v0,ann2,drivable,precision,1.0000
+quality_vs_gold,c05,v0,ann2,drivable,recall,1.0000
+quality_vs_gold,c05,v0,ann2,drivable,f1,1.0000
+quality_vs_gold,c05,v0,ann2,traffic_sign,a,20
+quality_vs_gold,c05,v0,ann2,traffic_sign,b,0
+quality_vs_gold,c05,v0,ann2,traffic_sign,matched,0
+quality_vs_gold,c05,v0,ann2,traffic_sign,precision,0.0000
+quality_vs_gold,c05,v0,ann2,traffic_sign,recall,
+quality_vs_gold,c05,v0,ann2,traffic_sign,f1,0.0000
+quality_vs_gold,c05,v0,ann2,micro,a,40
+quality_vs_gold,c05,v0,ann2,micro,b,20
+quality_vs_gold,c05,v0,ann2,micro,matched,20
+quality_vs_gold,c05,v0,ann2,micro,precision,0.5000
+quality_vs_gold,c05,v0,ann2,micro,recall,1.0000
+quality_vs_gold,c05,v0,ann2,micro,f1,0.6667
+flicker,c05,v0,ann2,vs_gold,confirmed,0
+flicker,c05,v0,ann2,vs_gold,transitions_checked,37
+flicker,c05,v0,ann2,raw_xml_changes,total,0
+quality_vs_gold,c05,v1,ann1,drivable,a,20
+quality_vs_gold,c05,v1,ann1,drivable,b,20
+quality_vs_gold,c05,v1,ann1,drivable,matched,20
+quality_vs_gold,c05,v1,ann1,drivable,precision,1.0000
+quality_vs_gold,c05,v1,ann1,drivable,recall,1.0000
+quality_vs_gold,c05,v1,ann1,drivable,f1,1.0000
+quality_vs_gold,c05,v1,ann1,micro,a,20
+quality_vs_gold,c05,v1,ann1,micro,b,20
+quality_vs_gold,c05,v1,ann1,micro,matched,20
+quality_vs_gold,c05,v1,ann1,micro,precision,1.0000
+quality_vs_gold,c05,v1,ann1,micro,recall,1.0000
+quality_vs_gold,c05,v1,ann1,micro,f1,1.0000
+flicker,c05,v1,ann1,vs_gold,confirmed,0
+flicker,c05,v1,ann1,vs_gold,transitions_checked,37
+flicker,c05,v1,ann1,raw_xml_changes,total,1
+quality_vs_gold,c05,v1,ann2,drivable,a,20
+quality_vs_gold,c05,v1,ann2,drivable,b,20
+quality_vs_gold,c05,v1,ann2,drivable,matched,20
+quality_vs_gold,c05,v1,ann2,drivable,precision,1.0000
+quality_vs_gold,c05,v1,ann2,drivable,recall,1.0000
+quality_vs_gold,c05,v1,ann2,drivable,f1,1.0000
+quality_vs_gold,c05,v1,ann2,traffic_sign,a,20
+quality_vs_gold,c05,v1,ann2,traffic_sign,b,0
+quality_vs_gold,c05,v1,ann2,traffic_sign,matched,0
+quality_vs_gold,c05,v1,ann2,traffic_sign,precision,0.0000
+quality_vs_gold,c05,v1,ann2,traffic_sign,recall,
+quality_vs_gold,c05,v1,ann2,traffic_sign,f1,0.0000
+quality_vs_gold,c05,v1,ann2,micro,a,40
+quality_vs_gold,c05,v1,ann2,micro,b,20
+quality_vs_gold,c05,v1,ann2,micro,matched,20
+quality_vs_gold,c05,v1,ann2,micro,precision,0.5000
+quality_vs_gold,c05,v1,ann2,micro,recall,1.0000
+quality_vs_gold,c05,v1,ann2,micro,f1,0.6667
+flicker,c05,v1,ann2,vs_gold,confirmed,0
+flicker,c05,v1,ann2,vs_gold,transitions_checked,37
+flicker,c05,v1,ann2,raw_xml_changes,total,1
+quality_vs_gold,40 frame,v0,ann1,drivable,a,40
+quality_vs_gold,40 frame,v0,ann1,drivable,b,40
+quality_vs_gold,40 frame,v0,ann1,drivable,matched,26
+quality_vs_gold,40 frame,v0,ann1,drivable,precision,0.6500
+quality_vs_gold,40 frame,v0,ann1,drivable,recall,0.6500
+quality_vs_gold,40 frame,v0,ann1,drivable,f1,0.6500
+quality_vs_gold,40 frame,v0,ann1,lane,a,20
+quality_vs_gold,40 frame,v0,ann1,lane,b,40
+quality_vs_gold,40 frame,v0,ann1,lane,matched,0
+quality_vs_gold,40 frame,v0,ann1,lane,precision,0.0000
+quality_vs_gold,40 frame,v0,ann1,lane,recall,0.0000
+quality_vs_gold,40 frame,v0,ann1,lane,f1,0.0000
+quality_vs_gold,40 frame,v0,ann1,traffic_light,a,40
+quality_vs_gold,40 frame,v0,ann1,traffic_light,b,60
+quality_vs_gold,40 frame,v0,ann1,traffic_light,matched,20
+quality_vs_gold,40 frame,v0,ann1,traffic_light,precision,0.5000
+quality_vs_gold,40 frame,v0,ann1,traffic_light,recall,0.3333
+quality_vs_gold,40 frame,v0,ann1,traffic_light,f1,0.4000
+quality_vs_gold,40 frame,v0,ann1,traffic_sign,a,20
+quality_vs_gold,40 frame,v0,ann1,traffic_sign,b,20
+quality_vs_gold,40 frame,v0,ann1,traffic_sign,matched,20
+quality_vs_gold,40 frame,v0,ann1,traffic_sign,precision,1.0000
+quality_vs_gold,40 frame,v0,ann1,traffic_sign,recall,1.0000
+quality_vs_gold,40 frame,v0,ann1,traffic_sign,f1,1.0000
+quality_vs_gold,40 frame,v0,ann1,micro,a,120
+quality_vs_gold,40 frame,v0,ann1,micro,b,160
+quality_vs_gold,40 frame,v0,ann1,micro,matched,66
+quality_vs_gold,40 frame,v0,ann1,micro,precision,0.5500
+quality_vs_gold,40 frame,v0,ann1,micro,recall,0.4125
+quality_vs_gold,40 frame,v0,ann1,micro,f1,0.4714
+flicker,40 frame,v0,ann1,vs_gold,confirmed,0
+flicker,40 frame,v0,ann1,vs_gold,transitions_checked,218
+flicker,40 frame,v0,ann1,raw_xml_changes,total,1
+quality_vs_gold,40 frame,v0,ann2,drivable,a,40
+quality_vs_gold,40 frame,v0,ann2,drivable,b,40
+quality_vs_gold,40 frame,v0,ann2,drivable,matched,20
+quality_vs_gold,40 frame,v0,ann2,drivable,precision,0.5000
+quality_vs_gold,40 frame,v0,ann2,drivable,recall,0.5000
+quality_vs_gold,40 frame,v0,ann2,drivable,f1,0.5000
+quality_vs_gold,40 frame,v0,ann2,lane,a,40
+quality_vs_gold,40 frame,v0,ann2,lane,b,40
+quality_vs_gold,40 frame,v0,ann2,lane,matched,20
+quality_vs_gold,40 frame,v0,ann2,lane,precision,0.5000
+quality_vs_gold,40 frame,v0,ann2,lane,recall,0.5000
+quality_vs_gold,40 frame,v0,ann2,lane,f1,0.5000
+quality_vs_gold,40 frame,v0,ann2,traffic_light,a,80
+quality_vs_gold,40 frame,v0,ann2,traffic_light,b,60
+quality_vs_gold,40 frame,v0,ann2,traffic_light,matched,17
+quality_vs_gold,40 frame,v0,ann2,traffic_light,precision,0.2125
+quality_vs_gold,40 frame,v0,ann2,traffic_light,recall,0.2833
+quality_vs_gold,40 frame,v0,ann2,traffic_light,f1,0.2429
+quality_vs_gold,40 frame,v0,ann2,traffic_sign,a,40
+quality_vs_gold,40 frame,v0,ann2,traffic_sign,b,20
+quality_vs_gold,40 frame,v0,ann2,traffic_sign,matched,20
+quality_vs_gold,40 frame,v0,ann2,traffic_sign,precision,0.5000
+quality_vs_gold,40 frame,v0,ann2,traffic_sign,recall,1.0000
+quality_vs_gold,40 frame,v0,ann2,traffic_sign,f1,0.6667
+quality_vs_gold,40 frame,v0,ann2,micro,a,200
+quality_vs_gold,40 frame,v0,ann2,micro,b,160
+quality_vs_gold,40 frame,v0,ann2,micro,matched,77
+quality_vs_gold,40 frame,v0,ann2,micro,precision,0.3850
+quality_vs_gold,40 frame,v0,ann2,micro,recall,0.4813
+quality_vs_gold,40 frame,v0,ann2,micro,f1,0.4278
+flicker,40 frame,v0,ann2,vs_gold,confirmed,0
+flicker,40 frame,v0,ann2,vs_gold,transitions_checked,282
+flicker,40 frame,v0,ann2,raw_xml_changes,total,0
+quality_vs_gold,40 frame,v1,ann1,drivable,a,40
+quality_vs_gold,40 frame,v1,ann1,drivable,b,40
+quality_vs_gold,40 frame,v1,ann1,drivable,matched,26
+quality_vs_gold,40 frame,v1,ann1,drivable,precision,0.6500
+quality_vs_gold,40 frame,v1,ann1,drivable,recall,0.6500
+quality_vs_gold,40 frame,v1,ann1,drivable,f1,0.6500
+quality_vs_gold,40 frame,v1,ann1,lane,a,26
+quality_vs_gold,40 frame,v1,ann1,lane,b,40
+quality_vs_gold,40 frame,v1,ann1,lane,matched,3
+quality_vs_gold,40 frame,v1,ann1,lane,precision,0.1154
+quality_vs_gold,40 frame,v1,ann1,lane,recall,0.0750
+quality_vs_gold,40 frame,v1,ann1,lane,f1,0.0909
+quality_vs_gold,40 frame,v1,ann1,traffic_light,a,80
+quality_vs_gold,40 frame,v1,ann1,traffic_light,b,60
+quality_vs_gold,40 frame,v1,ann1,traffic_light,matched,60
+quality_vs_gold,40 frame,v1,ann1,traffic_light,precision,0.7500
+quality_vs_gold,40 frame,v1,ann1,traffic_light,recall,1.0000
+quality_vs_gold,40 frame,v1,ann1,traffic_light,f1,0.8571
+quality_vs_gold,40 frame,v1,ann1,traffic_sign,a,20
+quality_vs_gold,40 frame,v1,ann1,traffic_sign,b,20
+quality_vs_gold,40 frame,v1,ann1,traffic_sign,matched,20
+quality_vs_gold,40 frame,v1,ann1,traffic_sign,precision,1.0000
+quality_vs_gold,40 frame,v1,ann1,traffic_sign,recall,1.0000
+quality_vs_gold,40 frame,v1,ann1,traffic_sign,f1,1.0000
+quality_vs_gold,40 frame,v1,ann1,micro,a,166
+quality_vs_gold,40 frame,v1,ann1,micro,b,160
+quality_vs_gold,40 frame,v1,ann1,micro,matched,109
+quality_vs_gold,40 frame,v1,ann1,micro,precision,0.6566
+quality_vs_gold,40 frame,v1,ann1,micro,recall,0.6813
+quality_vs_gold,40 frame,v1,ann1,micro,f1,0.6687
+flicker,40 frame,v1,ann1,vs_gold,confirmed,0
+flicker,40 frame,v1,ann1,vs_gold,transitions_checked,417
+flicker,40 frame,v1,ann1,raw_xml_changes,total,2
+quality_vs_gold,40 frame,v1,ann2,drivable,a,40
+quality_vs_gold,40 frame,v1,ann2,drivable,b,40
+quality_vs_gold,40 frame,v1,ann2,drivable,matched,20
+quality_vs_gold,40 frame,v1,ann2,drivable,precision,0.5000
+quality_vs_gold,40 frame,v1,ann2,drivable,recall,0.5000
+quality_vs_gold,40 frame,v1,ann2,drivable,f1,0.5000
+quality_vs_gold,40 frame,v1,ann2,lane,a,40
+quality_vs_gold,40 frame,v1,ann2,lane,b,40
+quality_vs_gold,40 frame,v1,ann2,lane,matched,40
+quality_vs_gold,40 frame,v1,ann2,lane,precision,1.0000
+quality_vs_gold,40 frame,v1,ann2,lane,recall,1.0000
+quality_vs_gold,40 frame,v1,ann2,lane,f1,1.0000
+quality_vs_gold,40 frame,v1,ann2,traffic_light,a,80
+quality_vs_gold,40 frame,v1,ann2,traffic_light,b,60
+quality_vs_gold,40 frame,v1,ann2,traffic_light,matched,17
+quality_vs_gold,40 frame,v1,ann2,traffic_light,precision,0.2125
+quality_vs_gold,40 frame,v1,ann2,traffic_light,recall,0.2833
+quality_vs_gold,40 frame,v1,ann2,traffic_light,f1,0.2429
+quality_vs_gold,40 frame,v1,ann2,traffic_sign,a,40
+quality_vs_gold,40 frame,v1,ann2,traffic_sign,b,20
+quality_vs_gold,40 frame,v1,ann2,traffic_sign,matched,20
+quality_vs_gold,40 frame,v1,ann2,traffic_sign,precision,0.5000
+quality_vs_gold,40 frame,v1,ann2,traffic_sign,recall,1.0000
+quality_vs_gold,40 frame,v1,ann2,traffic_sign,f1,0.6667
+quality_vs_gold,40 frame,v1,ann2,micro,a,200
+quality_vs_gold,40 frame,v1,ann2,micro,b,160
+quality_vs_gold,40 frame,v1,ann2,micro,matched,97
+quality_vs_gold,40 frame,v1,ann2,micro,precision,0.4850
+quality_vs_gold,40 frame,v1,ann2,micro,recall,0.6062
+quality_vs_gold,40 frame,v1,ann2,micro,f1,0.5389
+flicker,40 frame,v1,ann2,vs_gold,confirmed,0
+flicker,40 frame,v1,ann2,vs_gold,transitions_checked,376
+flicker,40 frame,v1,ann2,raw_xml_changes,total,2

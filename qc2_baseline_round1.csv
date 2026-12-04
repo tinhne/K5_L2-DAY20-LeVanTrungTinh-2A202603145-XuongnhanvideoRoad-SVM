@@ -1,0 +1,170 @@
+﻿clip_id,qc_code,status,evidence,jpeg_frame,xml_frame,track_id,label,severity,unit
+c01,QCD-25,ĐỦ HỒ SƠ,Đủ trường nguồn và giấy phép; đối chiếu quyền dùng trên trang nguồn.,,,,,,
+c01,QCD-27,ĐẠT,"20 JPEG rộng 1280 px, đúng mẫu tên và thứ tự, 20 mã băm khác nhau.",,,,,,
+c02,QCD-25,ĐỦ HỒ SƠ,Đủ trường nguồn và giấy phép; đối chiếu quyền dùng trên trang nguồn.,,,,,,
+c02,QCD-27,ĐẠT,"20 JPEG rộng 1280 px, đúng mẫu tên và thứ tự, 20 mã băm khác nhau.",,,,,,
+c03,QCD-25,ĐỦ HỒ SƠ,Đủ trường nguồn và giấy phép; đối chiếu quyền dùng trên trang nguồn.,,,,,,
+c03,QCD-27,ĐẠT,"20 JPEG rộng 1280 px, đúng mẫu tên và thứ tự, 20 mã băm khác nhau.",,,,,,
+c04,QCD-25,ĐỦ HỒ SƠ,Đủ trường nguồn và giấy phép; đối chiếu quyền dùng trên trang nguồn.,,,,,,
+c04,QCD-27,ĐẠT,"20 JPEG rộng 1280 px, đúng mẫu tên và thứ tự, 20 mã băm khác nhau.",,,,,,
+c05,QCD-25,ĐỦ HỒ SƠ,Đủ trường nguồn và giấy phép; đối chiếu quyền dùng trên trang nguồn.,,,,,,
+c05,QCD-27,ĐẠT,"20 JPEG rộng 1280 px, đúng mẫu tên và thứ tự, 20 mã băm khác nhau.",,,,,,
+c06,QCD-25,ĐỦ HỒ SƠ,Đủ trường nguồn và giấy phép; đối chiếu quyền dùng trên trang nguồn.,,,,,,
+c06,QCD-27,ĐẠT,"20 JPEG rộng 1280 px, đúng mẫu tên và thứ tự, 20 mã băm khác nhau.",,,,,,
+c07,QCD-25,ĐỦ HỒ SƠ,Đủ trường nguồn và giấy phép; đối chiếu quyền dùng trên trang nguồn.,,,,,,
+c07,QCD-27,ĐẠT,"20 JPEG rộng 1280 px, đúng mẫu tên và thứ tự, 20 mã băm khác nhau.",,,,,,
+c08,QCD-25,ĐỦ HỒ SƠ,Đủ trường nguồn và giấy phép; đối chiếu quyền dùng trên trang nguồn.,,,,,,
+c08,QCD-27,ĐẠT,"20 JPEG rộng 1280 px, đúng mẫu tên và thứ tự, 20 mã băm khác nhau.",,,,,,
+c09,QCD-25,ĐỦ HỒ SƠ,Đủ trường nguồn và giấy phép; đối chiếu quyền dùng trên trang nguồn.,,,,,,
+c09,QCD-27,ĐẠT,"20 JPEG rộng 1280 px, đúng mẫu tên và thứ tự, 20 mã băm khác nhau.",,,,,,
+c10,QCD-25,ĐỦ HỒ SƠ,Đủ trường nguồn và giấy phép; đối chiếu quyền dùng trên trang nguồn.,,,,,,
+c10,QCD-27,ĐẠT,"20 JPEG rộng 1280 px, đúng mẫu tên và thứ tự, 20 mã băm khác nhau.",,,,,,
+toan_nhom,QCD-26,CHƯA KIỂM,"Kiểm ảnh đã che biển số, khuôn mặt và GPS trước khi đưa ra ngoài thư mục nhóm.",,,,,,
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,001,0,0,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,001,0,1,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,001,0,2,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",001,0,5,lane,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",001,0,6,lane,,shape_frame
+c07,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,001,0,7,drivable,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,003,2,0,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,003,2,1,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,003,2,2,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",003,2,5,lane,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",003,2,6,lane,,shape_frame
+c07,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,003,2,7,drivable,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,005,4,0,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,005,4,1,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,005,4,2,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",005,4,5,lane,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",005,4,6,lane,,shape_frame
+c07,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,005,4,7,drivable,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,007,6,0,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,007,6,1,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,007,6,2,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,007,6,3,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,007,6,4,traffic_sign,,shape_frame
+c07,QC1-04,LỖI,"Vạch trái ở JPG 007 có vệt sơn trắng nhìn rõ quanh (360,569), polyline lệch về phía phải tại cùng cao độ.",007,6,5,lane,chính,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",007,6,6,lane,,shape_frame
+c07,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,007,6,7,drivable,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,009,8,0,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,009,8,1,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,009,8,2,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,009,8,3,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,009,8,4,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",009,8,5,lane,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",009,8,6,lane,,shape_frame
+c07,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,009,8,7,drivable,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,011,10,0,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,011,10,1,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,011,10,2,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,011,10,3,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,011,10,4,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",011,10,5,lane,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",011,10,6,lane,,shape_frame
+c07,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,011,10,7,drivable,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,013,12,0,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,013,12,1,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,013,12,2,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,013,12,3,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,013,12,4,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",013,12,5,lane,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",013,12,6,lane,,shape_frame
+c07,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,013,12,7,drivable,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,016,15,0,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,016,15,1,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,016,15,2,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",016,15,5,lane,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",016,15,6,lane,,shape_frame
+c07,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,016,15,7,drivable,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,019,18,0,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,019,18,1,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,019,18,2,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",019,18,5,lane,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",019,18,6,lane,,shape_frame
+c07,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,019,18,7,drivable,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,020,19,0,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,020,19,1,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,Đã so vị trí hộp với ảnh gốc và overlay; chưa thấy lỗi xác nhận được tại shape này.,020,19,2,traffic_sign,,shape_frame
+c07,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",020,19,5,lane,,shape_frame
+c07,QC1-04,LỖI,"Đầu gần kéo tới (780,719) trên nền nhựa, bên dưới vệt sơn trắng phải nhìn được quanh x≈700–725, y≈585–630.",020,19,6,lane,chính,shape_frame
+c07,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,020,19,7,drivable,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",001,0,0,lane,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",001,0,1,lane,,shape_frame
+c09,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,001,0,2,drivable,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",003,2,0,lane,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",003,2,1,lane,,shape_frame
+c09,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,003,2,2,drivable,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",005,4,0,lane,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",005,4,1,lane,,shape_frame
+c09,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,005,4,2,drivable,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",007,6,0,lane,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",007,6,1,lane,,shape_frame
+c09,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,007,6,2,drivable,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",009,8,0,lane,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",009,8,1,lane,,shape_frame
+c09,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,009,8,2,drivable,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",011,10,0,lane,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",011,10,1,lane,,shape_frame
+c09,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,011,10,2,drivable,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",013,12,0,lane,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",013,12,1,lane,,shape_frame
+c09,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,013,12,2,drivable,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",016,15,0,lane,,shape_frame
+c09,,ĐÃ RÀ,"Đã rà vị trí, chiều và điểm dừng theo vệt sơn thấy được; chưa thấy lỗi xác nhận được tại shape này.",016,15,1,lane,,shape_frame
+c09,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,016,15,2,drivable,,shape_frame
+c09,QC1-04,LỖI,Phần cuối kéo vào vùng vạch qua đường và asphalt phía xa; dừng tại đầu đoạn phân làn trắng trước vạch qua đường.,019,18,0,lane,chính,shape_frame
+c09,QC1-04,LỖI,Đường tiếp tục phía trên đoạn sơn trắng phải nhận được và chạm vùng vạch qua đường.,019,18,1,lane,chính,shape_frame
+c09,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,019,18,2,drivable,,shape_frame
+c09,QC1-04,LỖI,"Điểm xa (441,545) nằm sau dải vạch qua đường; polyline nối qua vùng thiếu vệt sơn phân làn.",020,19,0,lane,chính,shape_frame
+c09,QC1-04,LỖI,"Điểm xa (672,570) lên tới dải vạch qua đường trong khi vệt phân làn bên phải nằm gần (750,645).",020,19,1,lane,chính,shape_frame
+c09,,ĐÃ RÀ,Đã rà polygon theo phần mặt đường đi được; chưa thấy lỗi riêng xác nhận được tại shape này.,020,19,2,drivable,,shape_frame
+c07+c09,MẪU,98 SHAPE,"Chọn trước JPG 001,003,005,007,009,011,013,016,019,020 ở mỗi clip; kiểm toàn bộ shape có outside=0 ở 20 frame ảnh mẫu. So ảnh gốc và overlay theo QC1-04 tâm vạch và điểm dừng, QC1-07 ranh vùng lái, QC1-09/10 vị trí và nhận diện biển; chỉ chấm lỗi quan sát chắc. Số frame CVAT = số JPG trừ 1.",,,,,,method
+c07+c09,QCV-21–24,CHƯA CHỐT,"Mẫu này kiểm từng shape tại frame được chọn; cần xem chuyển động theo toàn chuỗi để chốt ID, trạng thái thuộc tính, giật hình có bù chuyển động camera và vòng đời track. Các mã này chưa tính vào số lỗi.",,,,,,scope
+c07+c09,TỔNG,REWORK,"Trong mẫu 98 shape có 0 lỗi nặng đã xác nhận, 6 shape có lỗi chính (6,12%), 0 lỗi nhẹ đã xác nhận. 68 shape c07, 30 shape c09; 38 biển, 40 vạch, 20 vùng xe chạy. Ngưỡng lỗi chính 5% bị vượt. Các dòng QCD được giữ riêng khỏi mẫu nhãn.",,,,,,summary
+c07,QC1-04,ĐÃ KHẮC PHỤC,"Đoạn qua (360,569) bám vệt sơn tốt hơn và lỗi lệch tâm đã ghi ở điểm đối chiếu đó được xử lý. Đầu gần ngoài vệt sơn hiện rõ vẫn khó xác nhận.",007,6,5,lane,,Recheck
+c07,QC1-04,ĐÃ KHẮC PHỤC,"Đầu gần chuyển từ (780,719) lên (722,625), nằm ở đầu vệt sơn còn nhìn thấy; phần kéo tới đáy ảnh đã được bỏ.",020,19,6,lane,,Recheck
+c09,QC1-04,ĐÃ KHẮC PHỤC,"Vạch trái rút về đoạn sơn trước vạch qua đường; điểm xa mới (375,604).",019,18,0,lane,,Recheck
+c09,QC1-04,ĐÃ KHẮC PHỤC,"Vạch phải kết thúc ở vệt sơn quan sát được; điểm xa mới (708,600) ở trước dải qua đường.",019,18,1,lane,,Recheck
+c09,QC1-04,ĐÃ KHẮC PHỤC,"Vạch trái trùng vệt sơn ở phần gần; điểm xa (330,623) ở trước dải qua đường.",020,19,0,lane,,Recheck
+c09,QC1-04,ĐÃ KHẮC PHỤC,"Vạch phải bám vệt trắng gần (750,645); điểm xa (723,621) không còn lên dải qua đường.",020,19,1,lane,,Recheck
+c07,QC1-04,ĐÃ RÀ MỐC KỀ,"Đã so ảnh gốc và overlay các JPG 006, 008 cho track 5 và JPG 019 cho track 6. Vạch trái ở cuối vùng gần có đoạn mờ, cần soi chuỗi liên tục để chốt đầu mút và độ lệch.",,,,,,Recheck_scope
+c09,QC1-04,ĐÃ RÀ MỐC KỀ,"Đã so hai track 0 và 1 tại JPG 018. Đoạn trước vạch qua đường được giữ; cần xem chuyển động qua mốc 017–018 để chốt QCV-23.",,,,,,Recheck_scope
+c07+c09,TỔNG KIỂM LẠI,6/6 LỖI GỐC ĐÃ KHẮC PHỤC,"Kiểm 6 lỗi gốc cùng 5 shape kề trên bản QC rework tạm. Kết quả chỉ áp dụng cho các lỗi gốc đã nêu. Số liệu baseline 6/98 giữ nguyên; chưa nghiệm thu lại mẫu 98 hoặc QCV-21–24.",,,,,,Recheck_summary
+c07,QC1-04,KHÔNG THẤY LỖI MỚI,"Vạch trái theo hướng đoạn sơn trắng mờ nhìn thấy; phần chỉnh so baseline không tạo lệch rõ.",003,2,5,lane,,Recheck_full
+c07,QC1-04,KHÔNG THẤY LỖI MỚI,"Đường mới bám vệt trắng gần bên trái; các đoạn đứt vẫn cùng trục vạch.",005,4,5,lane,,Recheck_full
+c07,QC1-04,CHỜ XÁC NHẬN,"Lỗi lệch tâm giữa vệt đã sửa. Đầu gần về x=0 qua vùng thiếu sơn nhìn thấy sau khi vệt gần ra khỏi khung; chưa đủ căn cứ chốt điểm dừng.",007,6,5,lane,,Recheck_full
+c07,QC1-07,KHÔNG THẤY LỖI MỚI,"Biên trái polygon đi theo phần vạch vừa chỉnh và không lấn lên lề đỏ trắng trong ảnh đối chiếu.",007,6,7,drivable,,Recheck_full
+c07,QC1-04,KHÔNG THẤY LỖI MỚI,"Vệt sơn gần mép trái xuất hiện lại và overlay đi qua vệt; phần sửa không tạo lệch rõ.",009,8,5,lane,,Recheck_full
+c07,QC1-07,KHÔNG THẤY LỖI MỚI,"Đã rà cạnh trái và đáy polygon. Phần chỉnh giữ vùng trực diện trên mặt đường.",009,8,7,drivable,,Recheck_full
+c07,QC1-04,CHỜ XÁC NHẬN,"Vạch phải đã thu ngắn. Vệt phía xa gần bóng xe quá nhạt để chốt đầu mút qua ảnh và overlay.",016,15,6,lane,,Recheck_full
+c07,QC1-04,CHỜ XÁC NHẬN,"Đầu gần đã nằm trên đoạn sơn thấy được. Đầu xa sát vùng tối, chưa xác nhận được vệt sơn tới điểm cuối.",019,18,6,lane,,Recheck_full
+c07,QC1-04,KHÔNG THẤY LỖI MỚI,"Vạch phải dừng ở đầu vệt gần và không kéo xuống đáy ảnh; hình vẽ trùng vệt trắng thấy được quanh (720,625).",020,19,6,lane,,Recheck_full
+c09,QC1-07,KHÔNG THẤY LỖI MỚI,"Polygon giữ vùng trực diện giữa hai vạch; phần chỉnh không tạo lấn vào bên lề.",007,6,2,drivable,,Recheck_full
+c09,QC1-07,KHÔNG THẤY LỖI MỚI,"Các đỉnh mới chỉ điều chỉnh biên vùng trực diện; không tạo cạnh sai rõ khi chồng lên mặt đường.",009,8,2,drivable,,Recheck_full
+c09,QC1-07,KHÔNG THẤY LỖI MỚI,"Vùng xe chạy giữ hướng giữa hai nét phân làn và không vươn tới vỉa hè.",013,12,2,drivable,,Recheck_full
+c09,QC1-04,KHÔNG THẤY LỖI MỚI,"Đường trái qua vệt sơn gần chạm đáy ảnh và dừng trước dải qua đường.",016,15,0,lane,,Recheck_full
+c09,QC1-04,KHÔNG THẤY LỖI MỚI,"Đường phải theo vệt sơn sát mép dưới và không kéo qua vạch qua đường.",016,15,1,lane,,Recheck_full
+c09,QC1-04,KHÔNG THẤY LỖI MỚI,"Đường trái giữ điểm dừng trên đoạn sơn trước dải qua đường.",019,18,0,lane,,Recheck_full
+c09,QC1-04,KHÔNG THẤY LỖI MỚI,"Đường phải giữ điểm dừng trên đoạn sơn trước dải qua đường.",019,18,1,lane,,Recheck_full
+c09,QC1-07,KHÔNG THẤY LỖI MỚI,"Rà polygon theo vùng có thể chạy qua dải người đi bộ phía trước. Phần chỉnh không tạo lấn lề rõ.",019,18,2,drivable,,Recheck_full
+c09,QC1-04,KHÔNG THẤY LỖI MỚI,"Đường trái dừng ở đoạn phân làn trước dải qua đường.",020,19,0,lane,,Recheck_full
+c09,QC1-04,KHÔNG THẤY LỖI MỚI,"Đường phải dừng ở đoạn phân làn trước dải qua đường.",020,19,1,lane,,Recheck_full
+c07+c09,TỔNG TÁI KIỂM,CHỜ XÁC NHẬN,"Rà ảnh gốc và overlay 19 shape có đổi hình học trong mẫu 98. Có 16 shape chưa thấy lỗi hình học mới và 3 shape chờ xác nhận đầu mút, đều ở c07. Không xác nhận thêm lỗi chính trong phần hình học đã rà. 79 shape có hình học tương đương baseline trong dung sai 0,1 px, không rà lại bằng mắt. Các mã QC ngoài phạm vi hình học và QCV toàn chuỗi chưa tái kiểm; chưa công bố tỷ lệ lỗi chính mới cho toàn mẫu.",,,,,,Recheck_full_summary
+c07,QC1-04,ĐÃ RÚT ĐẦU GẦN,"So ảnh gốc, XML CVAT và bản trim. Điểm gần chuyển từ (0,682) tới (332,577), bám vệt trắng còn thấy. Đầu xa (566,488) vẫn mờ và giữ nguyên từ bản CVAT, chưa chốt được tới điểm cuối.",007,6,5,lane,,Recheck_trim
+c07,QC1-04,ĐÃ RÚT ĐẦU GẦN,"Điểm gần chuyển từ (0,684) tới (233,608) tại vệt trắng kế tiếp. Đầu xa (567,488) giữ nguyên từ bản CVAT và còn mờ.",008,7,5,lane,,Recheck_trim
+c07,QC1-04,KHÔNG THẤY LỖI MỚI,"Vạch phải chỉ giữ đoạn (690,577) đến (681,553) quanh vệt sơn mờ; bỏ phần kéo về xa tới y=499.",016,15,6,lane,,Recheck_trim
+c07,QC1-04,KHÔNG THẤY LỖI MỚI,"Vạch phải giữ đoạn (694,581) đến (682,553) trên cùng dải sơn nhìn thấy ở frame kề.",017,16,6,lane,,Recheck_trim
+c07,QC1-04,KHÔNG THẤY LỖI MỚI,"Vạch phải rút về (700,589) đến (679,549). Bản trim không kéo lên vùng xe và bóng phía xa.",018,17,6,lane,,Recheck_trim
+c07,QC1-04,KHÔNG THẤY LỖI MỚI,"Vạch phải giữ đoạn (704,586) đến (680,553), bỏ đầu xa (657,495) ở vùng thiếu dấu vết sơn rõ.",019,18,6,lane,,Recheck_trim
+c07,TỔNG RÚT VẠCH,CHƯA THẤY LỖI CHÍNH MỚI,"Đã soi 6 shape ảnh hưởng trong XML trim tạm. Hai đầu gần của track 5 và bốn đầu xa của track 6 đã rút. Đầu xa vốn có của track 5 tại JPG 007–008 còn mờ. Chưa kiểm QCV toàn chuỗi hoặc chốt Release.",,,,,,Recheck_trim_summary
+c07,QCV-23,CHƯA THẤY GIẬT Ở ĐOẠN ĐÃ RÀ,"Rà JPG 005–009. Ở JPG006→007 một đỉnh dịch 14,14 px, phần đường vẽ trùng vùng quan sát lệch tối đa 6,68 px tại cùng hoành độ. Điểm đầu được rút trong lượt QC sau.",005–009,,5,lane,,qcv23_scope
+c09,QCV-23,KHỚP CHUYỂN ĐỘNG CAMERA,Rà JPG 016–019. Hai đầu gần ra khỏi đáy hình từ JPG016 sang JPG017 khi xe tiến. Các đầu còn lại di chuyển cùng vệt sơn trước vạch qua đường.,016–019,,0/1,lane,,qcv23_scope
+toan_nhom,QCV-21,SÀNG LỌC XML,12 XML / 54 track. 0 cặp track đổi ID được sàng lọc từ các hình khớp giữa hai frame kề. Việc gộp hai vật vào một track cần ảnh đối chiếu.,,,,,,qcv_screen
+toan_nhom,QCV-22,SÀNG LỌC XML,12 XML / 54 track. 0 mẫu thuộc tính A→B→A trong ba frame hiển thị liên tiếp. Chuyển trạng thái thật vẫn cần đối chiếu video.,,,,,,qcv_screen
+toan_nhom,QCV-23,SÀNG LỌC XML,"12 XML / 54 track. 30 cặp hình vạch hoặc vùng có độ lệch biên trung bình hai chiều trên 10 px. Đây là danh sách để soi ảnh, chưa phải số lỗi.",,,,,,qcv_screen
+toan_nhom,QCV-24,SÀNG LỌC XML,12 XML / 54 track. 0 khoảng vắng đúng một frame rồi hiện lại cùng ID. Thời điểm vào/ra ảnh và che khuất vẫn cần đối chiếu video.,,,,,,qcv_screen
+c07,QCV-23,1 CẶP XÁC NHẬN,JPG006→007 vệt gần ra khỏi mép; JPG008→009 đầu gần kéo tới x=0 qua vùng không còn sơn rõ. Đầu xa JPG007–008 thiếu căn cứ.,006–009,,5,lane,,qcv23_visual_baseline
+c07,QCV-23,"1 CẶP XÁC NHẬN, 1 CẶP CHỜ",JPG014→015 khó phân biệt vệt thật khỏi phản xạ. JPG015→016 đầu xa nhảy khoảng 57 px trong khi đầu gần gần như đứng yên.,014–016,,6,lane,,qcv23_visual_baseline
+c08,QCV-23,"8 CẶP XÁC NHẬN, 1 CẶP SÁT NGƯỠNG","Xác nhận 001→002, 002→003, 007→008, 011→012, 012→013, 014→015, 015→016, 016→017. 017→018 sát ngưỡng. Bảy cặp còn lại chủ yếu do chuyển động hoặc dịch sang nét đứt kế tiếp cùng dãy.",001–020,,1,lane,,qcv23_visual_baseline
+c09,QCV-23,1 CẶP XÁC NHẬN,JPG015→016 track 1: ở JPG015 đầu xa kéo vượt đoạn sơn tới gần vùng qua đường. Tám cặp còn lại theo chuyển động hoặc vệt sát đáy ra khỏi hình.,015–020,,0/1,lane,,qcv23_visual_baseline
+c10,QCV-23,1 CẶP XÁC NHẬN,JPG019 đầu gần được kéo vào ánh phản chiếu; JPG020 vệt thật lộ dài hơn nhưng đường gán co bất thường.,019–020,,1,lane,,qcv23_visual_baseline

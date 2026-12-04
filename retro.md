@@ -1,0 +1,5 @@
+# Retro nhóm (3 câu)
+
+1. **Chỉ số nào làm nhóm bất ngờ nhất, vì sao?** Micro F1 giữa hai người gán giảm từ 0,594 (v0) xuống 0,536 (v1) trong khi F1 của từng người so với team-gold lại tăng (ann1 0,471 → 0,669; ann2 0,428 → 0,539). Nguyên nhân là hai đèn xa của c01: hai bản đã cùng có bốn track đèn nhưng hộp đèn xa chỉ chồng nhau IoU 0,26–0,44, dưới ngưỡng 0,5. Vạch trái L1 c01 lệch trung bình 55,55 px vì một bản vẽ theo mép bó vỉa, một bản theo vệt sơn.
+2. **Quy tắc nào thay đổi nhiều nhất từ v0 sang v1?** EC-03 (vạch sát lề): gán lane khi phân biệt được vệt sơn với mép lề, giữ ID, và chỉ bật occluded ở frame có vật che. Ở Round 2 một bản thêm track vạch phải (6 frame), bản kia sửa lại 20 shape và đặt lại cờ occluded.
+3. **Nếu thu thập lại dữ liệu, nhóm sẽ thay đổi gì?** Kiểm góc quay bằng frame thật trước khi tạo task (c03 là máy đặt cố định ở mép đường, không đúng mục 3); thêm ít nhất một clip mưa (hiện 0 clip mưa); ghi đủ recorded_date (9/10 dòng còn trống); chọn overlap clip có vạch sơn rõ hơn và hai đầu đèn đủ lớn để hộp đo được.
