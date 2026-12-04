@@ -1,6 +1,6 @@
 # Lab Ngày 20 · Xưởng nhãn video Road/SVM
 
-Nhóm Lê Văn Trung Tính (2A202603145), gồm Nguyễn Văn Hùng (2A202603097), Thạch Trung Đức (2A202603141), Đinh Quang Thắng (2A202603152), Phí Minh Quân (2A202603081), Đinh Tuấn Thành (2A202603231).
+Nhóm gồm Lê Văn Trung Tính (2A202603145), Nguyễn Văn Hùng (2A202603097), Thạch Trung Đức (2A202603141), Đinh Quang Thắng (2A202603152), Phí Minh Quân (2A202603081), Đinh Tuấn Thành (2A202603231).
 
 - Quyết định: **Release** (xem `decision.md`). Báo cáo: `bao_cao_nghiem_thu.pdf`. Slide: `present.pdf`.
 - Guideline: `guideline_v0.pdf`, `guideline_v1.pdf`, `changelog.md`, `de_xuat_guideline.csv`, `edge_cases.csv`.
